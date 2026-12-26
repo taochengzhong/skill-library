@@ -1,2 +1,119 @@
-# skill-library
-陶成忠的 Skill 仓库：搜集整理各类 AI 技能并分类
+# Skill 仓库
+
+陶成忠的 AI Skill 收藏库：搜集所有可用技能，按用途分类整理。
+
+共 59 个技能，11 个分类。更新于 2026-12-27。
+
+## 购物消费（5）
+
+| 技能 | 中文名 | 用途 |
+|---|---|---|
+| `groceries` | 买菜购物 | 列清单并购买食品与日用品 |
+| `live-page-checks` | 实时查价 | 查商品当前价格库存，设置降价提醒 |
+| `marketplaces` | 二手交易 | 在二手平台买卖估价 |
+| `remember-products` | 收藏商品 | 保存和查看收藏的商品清单 |
+| `shopping` | 购物比价 | 找商品、比价、购买 |
+
+## 美食餐饮（2）
+
+| 技能 | 中文名 | 用途 |
+|---|---|---|
+| `food-ordering` | 外卖点餐 | 点外卖或自取餐食 |
+| `restaurant-reservations` | 餐厅订位 | 找有空位的餐厅并订位 |
+
+## 旅行出行（5）
+
+| 技能 | 中文名 | 用途 |
+|---|---|---|
+| `flight-booking` | 机票预订 | 搜索比较并预订航班 |
+| `flight-tracking` | 航班追踪 | 查询航班实时状态与变动提醒 |
+| `hotel-booking` | 酒店预订 | 比较住宿价格位置并预订 |
+| `trip-planning` | 旅行规划 | 规划完整行程 |
+| `trip-transport` | 旅行交通 | 租车、火车、渡轮等当地交通 |
+
+## 生活娱乐（3）
+
+| 技能 | 中文名 | 用途 |
+|---|---|---|
+| `event-tickets` | 活动票务 | 查找活动、比价选座、购票转票 |
+| `experience-booking` | 体验预订 | 预订各类体验活动 |
+| `place-discovery` | 找地方 | 查找比较餐厅、商店、景点等场所 |
+
+## 健康运动（3）
+
+| 技能 | 中文名 | 用途 |
+|---|---|---|
+| `fitness-tracking` | 健身追踪 | 分析活动、睡眠、恢复和身体数据 |
+| `health-review` | 健康整理 | 整理健康记录，就诊前准备问题 |
+| `workout-planning` | 健身计划 | 制定训练计划 |
+
+## 生活家居（2）
+
+| 技能 | 中文名 | 用途 |
+|---|---|---|
+| `home-control` | 智能家居 | 控制家中设备与场景 |
+| `home-search` | 找房 | 搜索和比较房源 |
+
+## 工作效率（11）
+
+| 技能 | 中文名 | 用途 |
+|---|---|---|
+| `business-brief` | 商业简报 | 整理商业信息生成简报 |
+| `documents` | 文档处理 | 读写修订文档、PDF、表格、演示稿 |
+| `email-management` | 邮件管理 | 查找、整理、起草和发送邮件 |
+| `form-design` | 表单设计 | 设计和制作表单 |
+| `goals` | 目标管理 | 设定和推进长期目标 |
+| `knowledge-organization` | 知识整理 | 整理笔记、笔记本和文档 |
+| `meeting-follow-up` | 会议跟进 | 把会议记录变成决策和待办 |
+| `scheduling` | 日程安排 | 协调时间、发邀请、订会议 |
+| `task-management` | 任务管理 | 管理待办任务 |
+| `translation` | 翻译 | 多语言翻译 |
+| `wide-research` | 深度调研 | 广泛搜集资料做研究 |
+
+## 财务金融（3）
+
+| 技能 | 中文名 | 用途 |
+|---|---|---|
+| `business-finance` | 企业财务 | 小企业财务管理与分析 |
+| `financial-planning` | 理财规划 | 预算、消费能力评估、债务偿还计划 |
+| `mortgage-comparison` | 房贷比较 | 比较房贷方案与利率 |
+
+## 创作媒体（6）
+
+| 技能 | 中文名 | 用途 |
+|---|---|---|
+| `generate_podcast` | 播客制作 | 调研、写稿并制作播客节目 |
+| `image-search` | 图片搜索 | 按关键词搜索图片与来源页 |
+| `media-library` | 照片库 | 搜索查看个人照片库 |
+| `music-discovery` | 音乐发现 | 找歌、推荐音乐、建歌单播放 |
+| `spoken-audio` | 语音合成 | 发送语音消息、朗读文本 |
+| `transcribe-recordings` | 录音转文字 | 把音频视频转成文字 |
+
+## 社交营销（8）
+
+| 技能 | 中文名 | 用途 |
+|---|---|---|
+| `advertising-campaigns` | 广告投放 | 策划和优化广告活动 |
+| `customer-outreach` | 客户触达 | 联系和跟进客户 |
+| `messaging` | 消息代发 | 用自己的账号给他人发消息并跟进 |
+| `share-ideas` | 分享想法 | 把想法分享给他人 |
+| `smb-product-shots` | 商品图美化 | 美化商品照片用于店铺和社交平台 |
+| `social-content-performance` | 社媒数据分析 | 分析社交媒体内容表现 |
+| `social-publishing` | 社媒发布 | 在社交平台发布内容 |
+| `store-operations` | 店铺运营 | 运营网店的日常事务 |
+
+## 系统工具（11）
+
+| 技能 | 中文名 | 用途 |
+|---|---|---|
+| `custom-connector-setup` | 自定义连接器 | 接入未内置的服务 API 并保存为连接器 |
+| `device-data` | 设备数据 | 读取手机同步的联系人与日历 |
+| `file-hosting` | 文件托管 | 把文件放到可分享的位置并生成链接 |
+| `forget` | 遗忘信息 | 按要求删除记忆中的信息 |
+| `muse-early-access` | Muse 抢先体验 | Muse 抢先体验计划相关 |
+| `muse-feedback` | Muse 反馈 | 向 Muse 团队提交反馈与功能建议 |
+| `muse_db` | Muse 数据库 | 查询 Muse 内部记录做诊断 |
+| `proactive-work` | 主动工作 | 主动跟进与提醒的规则 |
+| `self-awareness` | 自我认知 | 了解自身能力与状态 |
+| `subscription-status` | 订阅状态 | 查询 Muse 订阅与用量 |
+| `wearables-comms` | 穿戴设备 | 与穿戴设备通信 |

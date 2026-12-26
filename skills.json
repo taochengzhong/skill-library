@@ -1,0 +1,319 @@
+{
+ "社交营销": [
+  {
+   "id": "advertising-campaigns",
+   "name": "广告投放",
+   "description": "策划和优化广告活动"
+  },
+  {
+   "id": "customer-outreach",
+   "name": "客户触达",
+   "description": "联系和跟进客户"
+  },
+  {
+   "id": "messaging",
+   "name": "消息代发",
+   "description": "用自己的账号给他人发消息并跟进"
+  },
+  {
+   "id": "share-ideas",
+   "name": "分享想法",
+   "description": "把想法分享给他人"
+  },
+  {
+   "id": "smb-product-shots",
+   "name": "商品图美化",
+   "description": "美化商品照片用于店铺和社交平台"
+  },
+  {
+   "id": "social-content-performance",
+   "name": "社媒数据分析",
+   "description": "分析社交媒体内容表现"
+  },
+  {
+   "id": "social-publishing",
+   "name": "社媒发布",
+   "description": "在社交平台发布内容"
+  },
+  {
+   "id": "store-operations",
+   "name": "店铺运营",
+   "description": "运营网店的日常事务"
+  }
+ ],
+ "工作效率": [
+  {
+   "id": "business-brief",
+   "name": "商业简报",
+   "description": "整理商业信息生成简报"
+  },
+  {
+   "id": "documents",
+   "name": "文档处理",
+   "description": "读写修订文档、PDF、表格、演示稿"
+  },
+  {
+   "id": "email-management",
+   "name": "邮件管理",
+   "description": "查找、整理、起草和发送邮件"
+  },
+  {
+   "id": "form-design",
+   "name": "表单设计",
+   "description": "设计和制作表单"
+  },
+  {
+   "id": "goals",
+   "name": "目标管理",
+   "description": "设定和推进长期目标"
+  },
+  {
+   "id": "knowledge-organization",
+   "name": "知识整理",
+   "description": "整理笔记、笔记本和文档"
+  },
+  {
+   "id": "meeting-follow-up",
+   "name": "会议跟进",
+   "description": "把会议记录变成决策和待办"
+  },
+  {
+   "id": "scheduling",
+   "name": "日程安排",
+   "description": "协调时间、发邀请、订会议"
+  },
+  {
+   "id": "task-management",
+   "name": "任务管理",
+   "description": "管理待办任务"
+  },
+  {
+   "id": "translation",
+   "name": "翻译",
+   "description": "多语言翻译"
+  },
+  {
+   "id": "wide-research",
+   "name": "深度调研",
+   "description": "广泛搜集资料做研究"
+  }
+ ],
+ "财务金融": [
+  {
+   "id": "business-finance",
+   "name": "企业财务",
+   "description": "小企业财务管理与分析"
+  },
+  {
+   "id": "financial-planning",
+   "name": "理财规划",
+   "description": "预算、消费能力评估、债务偿还计划"
+  },
+  {
+   "id": "mortgage-comparison",
+   "name": "房贷比较",
+   "description": "比较房贷方案与利率"
+  }
+ ],
+ "系统工具": [
+  {
+   "id": "custom-connector-setup",
+   "name": "自定义连接器",
+   "description": "接入未内置的服务 API 并保存为连接器"
+  },
+  {
+   "id": "device-data",
+   "name": "设备数据",
+   "description": "读取手机同步的联系人与日历"
+  },
+  {
+   "id": "file-hosting",
+   "name": "文件托管",
+   "description": "把文件放到可分享的位置并生成链接"
+  },
+  {
+   "id": "forget",
+   "name": "遗忘信息",
+   "description": "按要求删除记忆中的信息"
+  },
+  {
+   "id": "muse-early-access",
+   "name": "Muse 抢先体验",
+   "description": "Muse 抢先体验计划相关"
+  },
+  {
+   "id": "muse-feedback",
+   "name": "Muse 反馈",
+   "description": "向 Muse 团队提交反馈与功能建议"
+  },
+  {
+   "id": "muse_db",
+   "name": "Muse 数据库",
+   "description": "查询 Muse 内部记录做诊断"
+  },
+  {
+   "id": "proactive-work",
+   "name": "主动工作",
+   "description": "主动跟进与提醒的规则"
+  },
+  {
+   "id": "self-awareness",
+   "name": "自我认知",
+   "description": "了解自身能力与状态"
+  },
+  {
+   "id": "subscription-status",
+   "name": "订阅状态",
+   "description": "查询 Muse 订阅与用量"
+  },
+  {
+   "id": "wearables-comms",
+   "name": "穿戴设备",
+   "description": "与穿戴设备通信"
+  }
+ ],
+ "生活娱乐": [
+  {
+   "id": "event-tickets",
+   "name": "活动票务",
+   "description": "查找活动、比价选座、购票转票"
+  },
+  {
+   "id": "experience-booking",
+   "name": "体验预订",
+   "description": "预订各类体验活动"
+  },
+  {
+   "id": "place-discovery",
+   "name": "找地方",
+   "description": "查找比较餐厅、商店、景点等场所"
+  }
+ ],
+ "健康运动": [
+  {
+   "id": "fitness-tracking",
+   "name": "健身追踪",
+   "description": "分析活动、睡眠、恢复和身体数据"
+  },
+  {
+   "id": "health-review",
+   "name": "健康整理",
+   "description": "整理健康记录，就诊前准备问题"
+  },
+  {
+   "id": "workout-planning",
+   "name": "健身计划",
+   "description": "制定训练计划"
+  }
+ ],
+ "旅行出行": [
+  {
+   "id": "flight-booking",
+   "name": "机票预订",
+   "description": "搜索比较并预订航班"
+  },
+  {
+   "id": "flight-tracking",
+   "name": "航班追踪",
+   "description": "查询航班实时状态与变动提醒"
+  },
+  {
+   "id": "hotel-booking",
+   "name": "酒店预订",
+   "description": "比较住宿价格位置并预订"
+  },
+  {
+   "id": "trip-planning",
+   "name": "旅行规划",
+   "description": "规划完整行程"
+  },
+  {
+   "id": "trip-transport",
+   "name": "旅行交通",
+   "description": "租车、火车、渡轮等当地交通"
+  }
+ ],
+ "美食餐饮": [
+  {
+   "id": "food-ordering",
+   "name": "外卖点餐",
+   "description": "点外卖或自取餐食"
+  },
+  {
+   "id": "restaurant-reservations",
+   "name": "餐厅订位",
+   "description": "找有空位的餐厅并订位"
+  }
+ ],
+ "创作媒体": [
+  {
+   "id": "generate_podcast",
+   "name": "播客制作",
+   "description": "调研、写稿并制作播客节目"
+  },
+  {
+   "id": "image-search",
+   "name": "图片搜索",
+   "description": "按关键词搜索图片与来源页"
+  },
+  {
+   "id": "media-library",
+   "name": "照片库",
+   "description": "搜索查看个人照片库"
+  },
+  {
+   "id": "music-discovery",
+   "name": "音乐发现",
+   "description": "找歌、推荐音乐、建歌单播放"
+  },
+  {
+   "id": "spoken-audio",
+   "name": "语音合成",
+   "description": "发送语音消息、朗读文本"
+  },
+  {
+   "id": "transcribe-recordings",
+   "name": "录音转文字",
+   "description": "把音频视频转成文字"
+  }
+ ],
+ "购物消费": [
+  {
+   "id": "groceries",
+   "name": "买菜购物",
+   "description": "列清单并购买食品与日用品"
+  },
+  {
+   "id": "live-page-checks",
+   "name": "实时查价",
+   "description": "查商品当前价格库存，设置降价提醒"
+  },
+  {
+   "id": "marketplaces",
+   "name": "二手交易",
+   "description": "在二手平台买卖估价"
+  },
+  {
+   "id": "remember-products",
+   "name": "收藏商品",
+   "description": "保存和查看收藏的商品清单"
+  },
+  {
+   "id": "shopping",
+   "name": "购物比价",
+   "description": "找商品、比价、购买"
+  }
+ ],
+ "生活家居": [
+  {
+   "id": "home-control",
+   "name": "智能家居",
+   "description": "控制家中设备与场景"
+  },
+  {
+   "id": "home-search",
+   "name": "找房",
+   "description": "搜索和比较房源"
+  }
+ ]
+}
