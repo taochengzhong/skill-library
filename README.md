@@ -117,3 +117,18 @@
 | `self-awareness` | 自我认知 | 了解自身能力与状态 |
 | `subscription-status` | 订阅状态 | 查询 Muse 订阅与用量 |
 | `wearables-comms` | 穿戴设备 | 与穿戴设备通信 |
+
+## 外部推荐技能包（8）
+
+来源：抖音「董董不懂」《新装 Muse 必装的8个技能》（2026-12-26），2026-12-27 收录。
+
+| 仓库 | 中文名 | 用途 |
+|---|---|---|
+| `jasonbitsmith/muse-skills` | 国内生活技能包 | 300个中文技能：京东保价、12306候补、支付宝账单等 |
+| `ScrapeCreators/social-media-research-skills` | 社媒调研 | 帖子热度、评论舆情、竞品拆解、广告分析 |
+| `jub0t/Concat` | 全自动剪辑 | 找素材、剪辑、字幕、导出4K，开源免费 |
+| `D4Vinci/Scrapling` | 抓数据工具 | 抓动态网页、绕拦截、盯价格 |
+| `kgmkm/muse-grok-x-search` | X实时搜索 | 关键词搜X、追热点、扒讨论串 |
+| `win4r/MuseAI-Skills` | 内置技能全集 | Muse内置技能原文存档 |
+| `alchaincyf/nuwa-skill` | 女娲 | 蒸馏思维方式成可直接用的技能 |
+| `mvanhorn/last30days-skill` | 近30天全网调研 | 扒Reddit/X/YouTube/新闻近30天讨论出报告 |
