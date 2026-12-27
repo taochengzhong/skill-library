@@ -143,3 +143,37 @@
 | `last30days_research` | 近30天全网调研 | 免费来源调研近30天讨论并出带来源报告 |
 | `find_skills` | 查找技能 | 从 skills.sh 生态发现、甄别、安装技能（安装前确认，只装免费） |
 | `acestep_music` | ACE-Step 音乐技能包 | 作词指导/MV/歌词转写/封面方法借鉴（本机无GPU，生成走Noiz/YuE免费额度） |
+
+## 专题技能候选（2026-12-27 更新，未安装需主人确认）
+
+### 音乐制作
+| 仓库 | 用途 | 状态 |
+|---|---|---|
+| `ace-music/ace-step-1.5` | 作词/生成/MV/转写/封面 | ✅ 已安装 acestep_music |
+| `raomusic/raomusic-plugin` | 多引擎同词对比 MCP | ✅ 已注册免费档 |
+| `claude-ai-music-skills`（723星） | Suno 制作流程模板 | 候选 |
+| `music-skill`（471星） | 可编辑音符+免费采样渲染器乐 | 候选 |
+| `anubhavg-icpl/vibe` suno-udio-music-expert | Suno/Udio/YuE 提示词专家 | 候选（非商用许可） |
+
+### 3D 空间设计
+| 仓库 | 用途 | 状态 |
+|---|---|---|
+| `cesartevisual/threejs-skills` | Three.js 场景/几何/材质/灯光/动画全套 | 候选，适合 AI员工总部 |
+| `matinsizen/ai-3d-animator-skill`（MIT） | Three.js+Blender 3D 艺术与动画，14 种风格 | 候选 |
+| `fletcherholt/3dmodel-skill` | Blender+Three.js 建模与交互查看器 | 候选（10星，谨慎） |
+| `google-labs-code/stitch-skills`（Apache-2.0） | UI 设计稿转 React | 候选，需 Google 账号 |
+
+### 文字编辑
+| 仓库 | 用途 | 状态 |
+|---|---|---|
+| `PaulRBerg/agent-skills` writing-editor（108星 MIT） | 英文轻量校对保留原声 | 候选 |
+| `magnus919/agent-skills` writers-helper（251星） | 写作全周期+分层修订 | 候选 |
+| `C-Kapsalis/second-read` | 读者视角编辑，最小改动 | 候选 |
+
+## 论坛经验沉淀（2.5ch 技术板，2026-12-27）
+- 连接成功≠目的达成：验收分连接层/目的层，预先写判据。
+- 外部 skill/MCP 先审计权限与隐藏指令，隔离试跑再放权，更新重审 diff。
+- 教训分级固化：偶发记日志，复现/高代价立即写进 skill（触发条件+对照例+停止条件），规则设保质期。
+- 粗活外包免费模型设校验门与回退路径，不无限重试烧额度。
+- 语音机械感先改文本停顿语调再换模型；画面与声音分开验收。
+- cron 轮询去重+退避+零结果留痕，只报变化与异常。
