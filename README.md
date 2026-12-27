@@ -2,7 +2,7 @@
 
 陶成忠的 AI Skill 收藏库：搜集所有可用技能，按用途分类整理。
 
-共 59 个技能，11 个分类。更新于 2026-12-27。
+共 59 个内置技能，11 个分类；另有 4 个自定义技能、10 个外部推荐技能包。更新于 2026-12-27。
 
 ## 购物消费（5）
 
@@ -118,17 +118,28 @@
 | `subscription-status` | 订阅状态 | 查询 Muse 订阅与用量 |
 | `wearables-comms` | 穿戴设备 | 与穿戴设备通信 |
 
-## 外部推荐技能包（8）
+## 外部推荐技能包（10）
 
 来源：抖音「董董不懂」《新装 Muse 必装的8个技能》（2026-12-26），2026-12-27 收录。
 
 | 仓库 | 中文名 | 用途 |
 |---|---|---|
 | `jasonbitsmith/muse-skills` | 国内生活技能包 | 300个中文技能：京东保价、12306候补、支付宝账单等 |
-| `ScrapeCreators/social-media-research-skills` | 社媒调研 | 帖子热度、评论舆情、竞品拆解、广告分析 |
+| `ScrapeCreators/social-media-research-skills` | 社媒调研 | 帖子热度、评论舆情、竞品拆解、广告分析（需付费 API Key，未安装） |
 | `jub0t/Concat` | 全自动剪辑 | 找素材、剪辑、字幕、导出4K，开源免费 |
 | `D4Vinci/Scrapling` | 抓数据工具 | 抓动态网页、绕拦截、盯价格 |
 | `kgmkm/muse-grok-x-search` | X实时搜索 | 关键词搜X、追热点、扒讨论串 |
 | `win4r/MuseAI-Skills` | 内置技能全集 | Muse内置技能原文存档 |
 | `alchaincyf/nuwa-skill` | 女娲 | 蒸馏思维方式成可直接用的技能 |
-| `mvanhorn/last30days-skill` | 近30天全网调研 | 扒Reddit/X/YouTube/新闻近30天讨论出报告 |
+| `mvanhorn/last30days-skill` | 近30天全网调研 | 扒Reddit/X/YouTube/新闻近30天讨论出报告（2026-12-27 已安装免费版，登记为自定义技能 last30days_research） |
+| `vercel-labs/skills`（find-skills） | 查找技能 | 从 skills.sh 开放生态发现、甄别、安装技能（2026-12-27 已安装，登记为自定义技能 find_skills） |
+| `ace-music/ace-step-1.5` | ACE-Step 音乐技能包 | 作词指导/生成/MV/歌词转写/封面 6 个 skill（2026-12-27 已安装免费版 MIT，登记为自定义技能 acestep_music；本机无 GPU 只借鉴方法） |
+
+## 自定义技能（4）
+
+| 技能 | 中文名 | 用途 |
+|---|---|---|
+| `music_production` | 音乐制作 | 完整歌曲流水线：作词→作曲→编曲→人声→混音→母带→MV，约180秒，完整五线谱 |
+| `last30days_research` | 近30天全网调研 | 免费来源调研近30天讨论并出带来源报告 |
+| `find_skills` | 查找技能 | 从 skills.sh 生态发现、甄别、安装技能（安装前确认，只装免费） |
+| `acestep_music` | ACE-Step 音乐技能包 | 作词指导/MV/歌词转写/封面方法借鉴（本机无GPU，生成走Noiz/YuE免费额度） |
