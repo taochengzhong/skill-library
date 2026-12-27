@@ -144,31 +144,31 @@
 | `find_skills` | 查找技能 | 从 skills.sh 生态发现、甄别、安装技能（安装前确认，只装免费） |
 | `acestep_music` | ACE-Step 音乐技能包 | 作词指导/MV/歌词转写/封面方法借鉴（本机无GPU，生成走Noiz/YuE免费额度） |
 
-## 专题技能候选（2026-12-27 更新，未安装需主人确认）
+## 专题技能（2026-12-27 主人批准安装，自定义技能现共 11 个）
 
 ### 音乐制作
 | 仓库 | 用途 | 状态 |
 |---|---|---|
 | `ace-music/ace-step-1.5` | 作词/生成/MV/转写/封面 | ✅ 已安装 acestep_music |
 | `raomusic/raomusic-plugin` | 多引擎同词对比 MCP | ✅ 已注册免费档 |
-| `claude-ai-music-skills`（723星） | Suno 制作流程模板 | 候选 |
-| `music-skill`（471星） | 可编辑音符+免费采样渲染器乐 | 候选 |
+| `bitwize-music-studio/claude-ai-music-skills`（CC0，约800星） | Suno 制作流程模板 | ✅ 已安装 suno_music_workflow（只借方法，不接 Suno MCP） |
+| `owoevan-dev/music-skill`（MIT，520星） | 可编辑音符+免费采样渲染器乐 | ✅ 已安装 instrumental_composer（音色库未下载） |
 | `anubhavg-icpl/vibe` suno-udio-music-expert | Suno/Udio/YuE 提示词专家 | 候选（非商用许可） |
 
 ### 3D 空间设计
 | 仓库 | 用途 | 状态 |
 |---|---|---|
-| `cesartevisual/threejs-skills` | Three.js 场景/几何/材质/灯光/动画全套 | 候选，适合 AI员工总部 |
-| `matinsizen/ai-3d-animator-skill`（MIT） | Three.js+Blender 3D 艺术与动画，14 种风格 | 候选 |
+| `cesartevisual/threejs-skills`（MIT） | Three.js 场景/几何/材质/灯光/动画全套 | ✅ 已安装 threejs_3d |
+| `matinsizen/ai-3d-animator-skill`（MIT） | Three.js+Blender 3D 艺术与动画，14 种风格 | ✅ 已安装 ai_3d_animator（方法借鉴） |
 | `fletcherholt/3dmodel-skill` | Blender+Three.js 建模与交互查看器 | 候选（10星，谨慎） |
 | `google-labs-code/stitch-skills`（Apache-2.0） | UI 设计稿转 React | 候选，需 Google 账号 |
 
 ### 文字编辑
 | 仓库 | 用途 | 状态 |
 |---|---|---|
-| `PaulRBerg/agent-skills` writing-editor（108星 MIT） | 英文轻量校对保留原声 | 候选 |
-| `magnus919/agent-skills` writers-helper（251星） | 写作全周期+分层修订 | 候选 |
-| `C-Kapsalis/second-read` | 读者视角编辑，最小改动 | 候选 |
+| `PaulRBerg/agent-skills` writing-editor（108星 MIT） | 英文轻量校对保留原声 | ✅ 已安装 writing_editor |
+| `magnus919/agent-skills` writers-helper（251星 MIT） | 写作全周期+分层修订 | ✅ 已安装 writers_helper |
+| `C-Kapsalis/second-read`（MIT） | 读者视角编辑，最小改动 | ✅ 已安装 second_read |
 
 ## 论坛经验沉淀（2.5ch 技术板，2026-12-27）
 - 连接成功≠目的达成：验收分连接层/目的层，预先写判据。
