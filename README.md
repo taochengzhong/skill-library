@@ -144,7 +144,7 @@
 | `find_skills` | 查找技能 | 从 skills.sh 生态发现、甄别、安装技能（安装前确认，只装免费） |
 | `acestep_music` | ACE-Step 音乐技能包 | 作词指导/MV/歌词转写/封面方法借鉴（本机无GPU，生成走Noiz/YuE免费额度） |
 
-## 专题技能（2026-12-27 主人批准安装，自定义技能现共 11 个）
+## 专题技能（2026-12-27 主人批准安装，自定义技能现共 12 个）
 
 ### 音乐制作
 | 仓库 | 用途 | 状态 |
@@ -153,6 +153,7 @@
 | `raomusic/raomusic-plugin` | 多引擎同词对比 MCP | ✅ 已注册免费档 |
 | `bitwize-music-studio/claude-ai-music-skills`（CC0，约800星） | Suno 制作流程模板 | ✅ 已安装 suno_music_workflow（只借方法，不接 Suno MCP） |
 | `owoevan-dev/music-skill`（MIT，520星） | 可编辑音符+免费采样渲染器乐 | ✅ 已安装 instrumental_composer（音色库未下载） |
+| `googlecreativelab/agent-skills` gemjam（Apache-2.0） | 五线谱VexFlow/MIDI乐理/和声分析/钢琴卷帘 8技能 | ✅ 已安装 gemjam_music |
 | `anubhavg-icpl/vibe` suno-udio-music-expert | Suno/Udio/YuE 提示词专家 | 候选（非商用许可） |
 
 ### 3D 空间设计
