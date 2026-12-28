@@ -1,60 +1,61 @@
 # Skill 仓库
 
 陶成忠的 AI Skill 收藏库：搜集所有可用技能，按用途分类整理。
+**总览（更新于 2026-12-28）**：内置技能 59 个（11 分类）· 自定义技能 16 个（5 分类）· 外部候选若干（未安装，见文末）。
+使用约定：回答问题前先查本仓库与已装 skill，有匹配按其流程办；安装新 skill 先安全扫描、主人确认、只装免费。
+## 目录
 
-共 59 个内置技能，11 个分类；另有 4 个自定义技能、10 个外部推荐技能包。更新于 2026-12-27。
+- [自定义技能](#自定义技能16)（音乐/视频/3D游戏/写作/研究工具）
+- [内置技能](#内置技能59)（11 分类）
+- [外部候选（未安装）](#外部候选未安装)
+- [经验沉淀与规则](#论坛经验沉淀25ch-技术板2026-12-27)（论坛/安全扫描/Godot自检/Skillify）
 
-## 购物消费（5）
+## 自定义技能（16）
 
-| 技能 | 中文名 | 用途 |
-|---|---|---|
-| `groceries` | 买菜购物 | 列清单并购买食品与日用品 |
-| `live-page-checks` | 实时查价 | 查商品当前价格库存，设置降价提醒 |
-| `marketplaces` | 二手交易 | 在二手平台买卖估价 |
-| `remember-products` | 收藏商品 | 保存和查看收藏的商品清单 |
-| `shopping` | 购物比价 | 找商品、比价、购买 |
+### 音乐制作（5）
 
-## 美食餐饮（2）
+| 技能 | 中文名 | 用途 | 来源 | 状态 |
+|---|---|---|---|---|
+| `music_production` | 音乐制作 | 完整歌曲流水线：作词→作曲→编曲→人声→混音→母带→MV，约180秒，完整五线谱 | 自建（主人长期标准） | ✅ 使用中 |
+| `acestep_music` | ACE-Step 音乐技能包 | caption/歌词结构/BPM调性规划、MV、歌词转写方法 | ace-music/ace-step-1.5（MIT） | ✅ 已安装（无GPU只借方法） |
+| `suno_music_workflow` | Suno 流程方法 | 写词韵律、风格提示词、母带响度、质检门 | bitwize-music-studio/claude-ai-music-skills（CC0） | ✅ 已安装（不接Suno） |
+| `instrumental_composer` | 器乐作曲 | 纯器乐/游戏循环/MIDI分轨，逐音符可改 | owoevan-dev/music-skill（MIT） | ✅ 已安装（音色库未下载） |
+| `gemjam_music` | GemJam 音乐包 | 完整五线谱VexFlow、MIDI乐理/和声、钢琴卷帘 | googlecreativelab/agent-skills（Apache-2.0） | ✅ 已安装（不用Gemini key） |
 
-| 技能 | 中文名 | 用途 |
-|---|---|---|
-| `food-ordering` | 外卖点餐 | 点外卖或自取餐食 |
-| `restaurant-reservations` | 餐厅订位 | 找有空位的餐厅并订位 |
+### 视频制作（1）
 
-## 旅行出行（5）
+| 技能 | 中文名 | 用途 | 来源 | 状态 |
+|---|---|---|---|---|
+| `muse_video_prompt` | Muse 视频提示词 | 六段式模板、30秒写明时长、超30秒分段拼接、抽帧验证 | masonmosen/muse-video-prompt-skill（MIT） | ✅ 已安装（扫描告警人工核查为误报） |
 
-| 技能 | 中文名 | 用途 |
-|---|---|---|
-| `flight-booking` | 机票预订 | 搜索比较并预订航班 |
-| `flight-tracking` | 航班追踪 | 查询航班实时状态与变动提醒 |
-| `hotel-booking` | 酒店预订 | 比较住宿价格位置并预订 |
-| `trip-planning` | 旅行规划 | 规划完整行程 |
-| `trip-transport` | 旅行交通 | 租车、火车、渡轮等当地交通 |
+### 3D 与游戏（5）
 
-## 生活娱乐（3）
+| 技能 | 中文名 | 用途 | 来源 | 状态 |
+|---|---|---|---|---|
+| `threejs_3d` | Three.js 3D | 3D空间/场景/大楼/游戏画面：几何材质灯光动画交互性能 | cesartevisual/threejs-skills（MIT） | ✅ 已安装 |
+| `ai_3d_animator` | AI 3D 动画师 | 3D美术风格、分镜、动画原则、MV视觉 | matinsizen/ai-3d-animator-skill（MIT） | ✅ 已安装（方法借鉴） |
+| `mobile_3d_legibility` | 3D 手机可读性 | 标识文字手机默认视角一眼看清再交付 | 自学沉淀 | ✅ 使用中 |
+| `godot_android_delivery` | Godot 安卓交付 | Godot打包APK、覆盖安装保签名存档、Beckett只读自检 | 自学沉淀 | ✅ 使用中 |
+| `godot_procedural_character` | Godot 萌系建模 | 几何体拼萌系角色、进化特征递增、属性肢体攻击 | 自学沉淀（Skillify） | ✅ 使用中（扫描0分） |
 
-| 技能 | 中文名 | 用途 |
-|---|---|---|
-| `event-tickets` | 活动票务 | 查找活动、比价选座、购票转票 |
-| `experience-booking` | 体验预订 | 预订各类体验活动 |
-| `place-discovery` | 找地方 | 查找比较餐厅、商店、景点等场所 |
+### 写作编辑（3）
 
-## 健康运动（3）
+| 技能 | 中文名 | 用途 | 来源 | 状态 |
+|---|---|---|---|---|
+| `writers_helper` | 写作助手 | 创作/歌词/文案结构规划与分层修订 | magnus919/agent-skills（MIT） | ✅ 已安装 |
+| `second_read` | 读者视角编辑 | 发布前审稿、最小改动、必改/可选标注 | C-Kapsalis/second-read（MIT） | ✅ 已安装 |
+| `writing_editor` | 英文校对 | 英文语法标点校对保留原声 | PaulRBerg/agent-skills（MIT） | ✅ 已安装 |
 
-| 技能 | 中文名 | 用途 |
-|---|---|---|
-| `fitness-tracking` | 健身追踪 | 分析活动、睡眠、恢复和身体数据 |
-| `health-review` | 健康整理 | 整理健康记录，就诊前准备问题 |
-| `workout-planning` | 健身计划 | 制定训练计划 |
+### 研究与工具（2）
 
-## 生活家居（2）
+| 技能 | 中文名 | 用途 | 来源 | 状态 |
+|---|---|---|---|---|
+| `last30days_research` | 近30天调研 | Reddit/X/YouTube/新闻免费来源出带来源报告 | mvanhorn/last30days-skill | ✅ 已安装（只用免费来源） |
+| `find_skills` | 查找技能 | skills.sh生态发现甄别安装，先扫描再确认只装免费 | vercel-labs/skills | ✅ 已安装 |
 
-| 技能 | 中文名 | 用途 |
-|---|---|---|
-| `home-control` | 智能家居 | 控制家中设备与场景 |
-| `home-search` | 找房 | 搜索和比较房源 |
+## 内置技能（59）
 
-## 工作效率（11）
+### 工作效率（11）
 
 | 技能 | 中文名 | 用途 |
 |---|---|---|
@@ -70,15 +71,7 @@
 | `translation` | 翻译 | 多语言翻译 |
 | `wide-research` | 深度调研 | 广泛搜集资料做研究 |
 
-## 财务金融（3）
-
-| 技能 | 中文名 | 用途 |
-|---|---|---|
-| `business-finance` | 企业财务 | 小企业财务管理与分析 |
-| `financial-planning` | 理财规划 | 预算、消费能力评估、债务偿还计划 |
-| `mortgage-comparison` | 房贷比较 | 比较房贷方案与利率 |
-
-## 创作媒体（6）
+### 创作媒体（6）
 
 | 技能 | 中文名 | 用途 |
 |---|---|---|
@@ -89,7 +82,7 @@
 | `spoken-audio` | 语音合成 | 发送语音消息、朗读文本 |
 | `transcribe-recordings` | 录音转文字 | 把音频视频转成文字 |
 
-## 社交营销（8）
+### 社交营销（8）
 
 | 技能 | 中文名 | 用途 |
 |---|---|---|
@@ -102,7 +95,65 @@
 | `social-publishing` | 社媒发布 | 在社交平台发布内容 |
 | `store-operations` | 店铺运营 | 运营网店的日常事务 |
 
-## 系统工具（11）
+### 购物消费（5）
+
+| 技能 | 中文名 | 用途 |
+|---|---|---|
+| `groceries` | 买菜购物 | 列清单并购买食品与日用品 |
+| `live-page-checks` | 实时查价 | 查商品当前价格库存，设置降价提醒 |
+| `marketplaces` | 二手交易 | 在二手平台买卖估价 |
+| `remember-products` | 收藏商品 | 保存和查看收藏的商品清单 |
+| `shopping` | 购物比价 | 找商品、比价、购买 |
+
+### 美食餐饮（2）
+
+| 技能 | 中文名 | 用途 |
+|---|---|---|
+| `food-ordering` | 外卖点餐 | 点外卖或自取餐食 |
+| `restaurant-reservations` | 餐厅订位 | 找有空位的餐厅并订位 |
+
+### 旅行出行（5）
+
+| 技能 | 中文名 | 用途 |
+|---|---|---|
+| `flight-booking` | 机票预订 | 搜索比较并预订航班 |
+| `flight-tracking` | 航班追踪 | 查询航班实时状态与变动提醒 |
+| `hotel-booking` | 酒店预订 | 比较住宿价格位置并预订 |
+| `trip-planning` | 旅行规划 | 规划完整行程 |
+| `trip-transport` | 旅行交通 | 租车、火车、渡轮等当地交通 |
+
+### 生活娱乐（3）
+
+| 技能 | 中文名 | 用途 |
+|---|---|---|
+| `event-tickets` | 活动票务 | 查找活动、比价选座、购票转票 |
+| `experience-booking` | 体验预订 | 预订各类体验活动 |
+| `place-discovery` | 找地方 | 查找比较餐厅、商店、景点等场所 |
+
+### 健康运动（3）
+
+| 技能 | 中文名 | 用途 |
+|---|---|---|
+| `fitness-tracking` | 健身追踪 | 分析活动、睡眠、恢复和身体数据 |
+| `health-review` | 健康整理 | 整理健康记录，就诊前准备问题 |
+| `workout-planning` | 健身计划 | 制定训练计划 |
+
+### 生活家居（2）
+
+| 技能 | 中文名 | 用途 |
+|---|---|---|
+| `home-control` | 智能家居 | 控制家中设备与场景 |
+| `home-search` | 找房 | 搜索和比较房源 |
+
+### 财务金融（3）
+
+| 技能 | 中文名 | 用途 |
+|---|---|---|
+| `business-finance` | 企业财务 | 小企业财务管理与分析 |
+| `financial-planning` | 理财规划 | 预算、消费能力评估、债务偿还计划 |
+| `mortgage-comparison` | 房贷比较 | 比较房贷方案与利率 |
+
+### 系统工具（11）
 
 | 技能 | 中文名 | 用途 |
 |---|---|---|
@@ -118,58 +169,27 @@
 | `subscription-status` | 订阅状态 | 查询 Muse 订阅与用量 |
 | `wearables-comms` | 穿戴设备 | 与穿戴设备通信 |
 
-## 外部推荐技能包（10）
+## 外部候选（未安装）
 
-来源：抖音「董董不懂」《新装 Muse 必装的8个技能》（2026-12-26），2026-12-27 收录。
+安装前先扫描、主人确认、只装免费。已安装的外部包已移入上方自定义技能表，不再重复列。
 
-| 仓库 | 中文名 | 用途 |
-|---|---|---|
-| `jasonbitsmith/muse-skills` | 国内生活技能包 | 300个中文技能：京东保价、12306候补、支付宝账单等 |
-| `ScrapeCreators/social-media-research-skills` | 社媒调研 | 帖子热度、评论舆情、竞品拆解、广告分析（需付费 API Key，未安装） |
-| `jub0t/Concat` | 全自动剪辑 | 找素材、剪辑、字幕、导出4K，开源免费 |
-| `D4Vinci/Scrapling` | 抓数据工具 | 抓动态网页、绕拦截、盯价格 |
-| `kgmkm/muse-grok-x-search` | X实时搜索 | 关键词搜X、追热点、扒讨论串 |
-| `win4r/MuseAI-Skills` | 内置技能全集 | Muse内置技能原文存档 |
-| `alchaincyf/nuwa-skill` | 女娲 | 蒸馏思维方式成可直接用的技能 |
-| `mvanhorn/last30days-skill` | 近30天全网调研 | 扒Reddit/X/YouTube/新闻近30天讨论出报告（2026-12-27 已安装免费版，登记为自定义技能 last30days_research） |
-| `vercel-labs/skills`（find-skills） | 查找技能 | 从 skills.sh 开放生态发现、甄别、安装技能（2026-12-27 已安装，登记为自定义技能 find_skills） |
-| `ace-music/ace-step-1.5` | ACE-Step 音乐技能包 | 作词指导/生成/MV/歌词转写/封面 6 个 skill（2026-12-27 已安装免费版 MIT，登记为自定义技能 acestep_music；本机无 GPU 只借鉴方法） |
+### 技能包候选
 
-## 自定义技能（4）
-
-| 技能 | 中文名 | 用途 |
-|---|---|---|
-| `music_production` | 音乐制作 | 完整歌曲流水线：作词→作曲→编曲→人声→混音→母带→MV，约180秒，完整五线谱 |
-| `last30days_research` | 近30天全网调研 | 免费来源调研近30天讨论并出带来源报告 |
-| `find_skills` | 查找技能 | 从 skills.sh 生态发现、甄别、安装技能（安装前确认，只装免费） |
-| `acestep_music` | ACE-Step 音乐技能包 | 作词指导/MV/歌词转写/封面方法借鉴（本机无GPU，生成走Noiz/YuE免费额度） |
-
-## 专题技能（2026-12-27 主人批准安装，自定义技能现共 12 个）
-
-### 音乐制作
 | 仓库 | 用途 | 状态 |
 |---|---|---|
-| `ace-music/ace-step-1.5` | 作词/生成/MV/转写/封面 | ✅ 已安装 acestep_music |
-| `raomusic/raomusic-plugin` | 多引擎同词对比 MCP | ✅ 已注册免费档 |
-| `bitwize-music-studio/claude-ai-music-skills`（CC0，约800星） | Suno 制作流程模板 | ✅ 已安装 suno_music_workflow（只借方法，不接 Suno MCP） |
-| `owoevan-dev/music-skill`（MIT，520星） | 可编辑音符+免费采样渲染器乐 | ✅ 已安装 instrumental_composer（音色库未下载） |
-| `googlecreativelab/agent-skills` gemjam（Apache-2.0） | 五线谱VexFlow/MIDI乐理/和声分析/钢琴卷帘 8技能 | ✅ 已安装 gemjam_music |
+| `jasonbitsmith/muse-skills` | 国内生活技能包：京东保价、12306候补、支付宝账单等 | 候选 |
+| `ScrapeCreators/social-media-research-skills` | 社媒调研：热度、舆情、竞品、广告分析 | 候选（需付费 API Key） |
+| `jub0t/Concat` | 全自动剪辑：素材、剪辑、字幕、导出4K | 候选（开源免费） |
+| `D4Vinci/Scrapling` | 抓动态网页、绕拦截、盯价格 | 候选 |
+| `kgmkm/muse-grok-x-search` | X 实时搜索、追热点 | 候选 |
+| `win4r/MuseAI-Skills` | Muse 内置技能原文存档 | 候选 |
+| `alchaincyf/nuwa-skill` | 蒸馏思维方式成技能 | 候选 |
 | `anubhavg-icpl/vibe` suno-udio-music-expert | Suno/Udio/YuE 提示词专家 | 候选（非商用许可） |
-
-### 3D 空间设计
-| 仓库 | 用途 | 状态 |
-|---|---|---|
-| `cesartevisual/threejs-skills`（MIT） | Three.js 场景/几何/材质/灯光/动画全套 | ✅ 已安装 threejs_3d |
-| `matinsizen/ai-3d-animator-skill`（MIT） | Three.js+Blender 3D 艺术与动画，14 种风格 | ✅ 已安装 ai_3d_animator（方法借鉴） |
-| `fletcherholt/3dmodel-skill` | Blender+Three.js 建模与交互查看器 | 候选（10星，谨慎） |
+| `fletcherholt/3dmodel-skill` | Blender+Three.js 建模查看器 | 候选（10星，谨慎） |
 | `google-labs-code/stitch-skills`（Apache-2.0） | UI 设计稿转 React | 候选，需 Google 账号 |
+| `raomusic/raomusic-plugin` | 多引擎同词对比 MCP | ✅ 已注册 RaoMusic 免费档（非 skill 安装） |
 
-### 文字编辑
-| 仓库 | 用途 | 状态 |
-|---|---|---|
-| `PaulRBerg/agent-skills` writing-editor（108星 MIT） | 英文轻量校对保留原声 | ✅ 已安装 writing_editor |
-| `magnus919/agent-skills` writers-helper（251星 MIT） | 写作全周期+分层修订 | ✅ 已安装 writers_helper |
-| `C-Kapsalis/second-read`（MIT） | 读者视角编辑，最小改动 | ✅ 已安装 second_read |
+来源：抖音「董董不懂」《新装 Muse 必装的8个技能》及 2026-12-27 专题调研。
 
 ## 论坛经验沉淀（2.5ch 技术板，2026-12-27）
 - 连接成功≠目的达成：验收分连接层/目的层，预先写判据。
@@ -244,12 +264,3 @@
 
 - 新增自定义技能 `godot_procedural_character`（Godot 程序化萌系角色建模）：沉淀《精灵大冒险》经验——几何体参数化拼萌系精灵/训练师（大头小身、眼高光腮红爪垫肚皮分区）、进化阶段特征递增（翅膀大角→王冠光环三尾）、按属性选肢体攻击动作（火喷火/水喷水/草藤蔓/电电弧/普攻挥爪）、squash&stretch 待机、原创不照抄 IP、交付前 Beckett 只读自检截图。已用自研扫描器扫描：0 分 low、无告警。custom skill 现共 15 个。
 - 每月 skill 瘦身对照报告定时任务已建（每月 1 号上午约 10 点）：关掉 skill 对照裸模型效果、删过时条目、合并重复，报告等主人决定删留，不自行删除。
-
-## 视频制作技能（2026-12-28 主人批准安装）
-
-| 仓库 | 用途 | 状态 |
-|---|---|---|
-| `masonmosen/muse-video-prompt-skill`（MIT，约1167星） | Muse 内置视频提示词六段式模板、30秒单条写明时长、超30秒分段拼接、抽帧验证 | ✅ 已安装 muse_video_prompt |
-
-- 安装前按安全扫描流程扫描：98 分 critical，11 条告警逐条人工核查为误报/可控——「读凭据」为 README 否定句误报；「子进程」为 bin/extract_frames.py 以参数列表调本地 ffprobe/ffmpeg 抽帧（无 shell、无网络、无凭据）；「安装命令」为仓库自身 clone 说明；非文本文件为 LICENSE 与 4 张示例图。主人明确确认知晓处理外部内容可能运行代码的风险后安装。
-- 本地适配：对白语言/口音按主人当次要求，不采用源码台湾腔默认；抽帧脚本只用于自己生成的视频。custom skill 现共 16 个。

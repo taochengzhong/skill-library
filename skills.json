@@ -315,5 +315,135 @@
    "name": "找房",
    "description": "搜索和比较房源"
   }
+ ],
+ "自定义技能": [
+  {
+   "id": "music_production",
+   "name": "音乐制作",
+   "description": "完整歌曲流水线：作词→作曲→编曲→人声→混音→母带→MV，约180秒，完整五线谱",
+   "category": "音乐制作",
+   "source": "自建（主人长期标准）",
+   "status": "✅ 使用中"
+  },
+  {
+   "id": "acestep_music",
+   "name": "ACE-Step 音乐技能包",
+   "description": "caption/歌词结构/BPM调性规划、MV、歌词转写方法",
+   "category": "音乐制作",
+   "source": "ace-music/ace-step-1.5（MIT）",
+   "status": "✅ 已安装（无GPU只借方法）"
+  },
+  {
+   "id": "suno_music_workflow",
+   "name": "Suno 流程方法",
+   "description": "写词韵律、风格提示词、母带响度、质检门",
+   "category": "音乐制作",
+   "source": "bitwize-music-studio/claude-ai-music-skills（CC0）",
+   "status": "✅ 已安装（不接Suno）"
+  },
+  {
+   "id": "instrumental_composer",
+   "name": "器乐作曲",
+   "description": "纯器乐/游戏循环/MIDI分轨，逐音符可改",
+   "category": "音乐制作",
+   "source": "owoevan-dev/music-skill（MIT）",
+   "status": "✅ 已安装（音色库未下载）"
+  },
+  {
+   "id": "gemjam_music",
+   "name": "GemJam 音乐包",
+   "description": "完整五线谱VexFlow、MIDI乐理/和声、钢琴卷帘",
+   "category": "音乐制作",
+   "source": "googlecreativelab/agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（不用Gemini key）"
+  },
+  {
+   "id": "muse_video_prompt",
+   "name": "Muse 视频提示词",
+   "description": "六段式模板、30秒写明时长、超30秒分段拼接、抽帧验证",
+   "category": "视频制作",
+   "source": "masonmosen/muse-video-prompt-skill（MIT）",
+   "status": "✅ 已安装（扫描告警人工核查为误报）"
+  },
+  {
+   "id": "threejs_3d",
+   "name": "Three.js 3D",
+   "description": "3D空间/场景/大楼/游戏画面：几何材质灯光动画交互性能",
+   "category": "3D 与游戏",
+   "source": "cesartevisual/threejs-skills（MIT）",
+   "status": "✅ 已安装"
+  },
+  {
+   "id": "ai_3d_animator",
+   "name": "AI 3D 动画师",
+   "description": "3D美术风格、分镜、动画原则、MV视觉",
+   "category": "3D 与游戏",
+   "source": "matinsizen/ai-3d-animator-skill（MIT）",
+   "status": "✅ 已安装（方法借鉴）"
+  },
+  {
+   "id": "mobile_3d_legibility",
+   "name": "3D 手机可读性",
+   "description": "标识文字手机默认视角一眼看清再交付",
+   "category": "3D 与游戏",
+   "source": "自学沉淀",
+   "status": "✅ 使用中"
+  },
+  {
+   "id": "godot_android_delivery",
+   "name": "Godot 安卓交付",
+   "description": "Godot打包APK、覆盖安装保签名存档、Beckett只读自检",
+   "category": "3D 与游戏",
+   "source": "自学沉淀",
+   "status": "✅ 使用中"
+  },
+  {
+   "id": "godot_procedural_character",
+   "name": "Godot 萌系建模",
+   "description": "几何体拼萌系角色、进化特征递增、属性肢体攻击",
+   "category": "3D 与游戏",
+   "source": "自学沉淀（Skillify）",
+   "status": "✅ 使用中（扫描0分）"
+  },
+  {
+   "id": "writers_helper",
+   "name": "写作助手",
+   "description": "创作/歌词/文案结构规划与分层修订",
+   "category": "写作编辑",
+   "source": "magnus919/agent-skills（MIT）",
+   "status": "✅ 已安装"
+  },
+  {
+   "id": "second_read",
+   "name": "读者视角编辑",
+   "description": "发布前审稿、最小改动、必改/可选标注",
+   "category": "写作编辑",
+   "source": "C-Kapsalis/second-read（MIT）",
+   "status": "✅ 已安装"
+  },
+  {
+   "id": "writing_editor",
+   "name": "英文校对",
+   "description": "英文语法标点校对保留原声",
+   "category": "写作编辑",
+   "source": "PaulRBerg/agent-skills（MIT）",
+   "status": "✅ 已安装"
+  },
+  {
+   "id": "last30days_research",
+   "name": "近30天调研",
+   "description": "Reddit/X/YouTube/新闻免费来源出带来源报告",
+   "category": "研究与工具",
+   "source": "mvanhorn/last30days-skill",
+   "status": "✅ 已安装（只用免费来源）"
+  },
+  {
+   "id": "find_skills",
+   "name": "查找技能",
+   "description": "skills.sh生态发现甄别安装，先扫描再确认只装免费",
+   "category": "研究与工具",
+   "source": "vercel-labs/skills",
+   "status": "✅ 已安装"
+  }
  ]
 }
