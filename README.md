@@ -178,3 +178,21 @@
 - 粗活外包免费模型设校验门与回退路径，不无限重试烧额度。
 - 语音机械感先改文本停顿语调再换模型；画面与声音分开验收。
 - cron 轮询去重+退避+零结果留痕，只报变化与异常。
+
+## 安全扫描（2026-12-28 主人采纳）
+
+外部 skill 本质是给 AI 的指示加代码，可能要求读凭据、把数据送外部或下载远端代码执行。落地规则：
+
+- **装外部 skill 前先扫描、再请主人确认**：用本机零依赖离线静态扫描器
+  `~/workspace/tools/skill-scanner/skill_scanner.py`（不外联、不索要 key、不执行被扫代码）
+  先扫候选 skill，汇报风险分（0–100）与逐条告警，主人明确确认后才安装；只装免费的。
+  高风险告警如实列出，不擅自删除 skill，删留由主人决定。
+- **每周五整理本仓库时，对外部 skill 先扫一遍再汇报**，汇报附风险分与告警摘要。
+- 选型记录：NVIDIA/SkillSpector（Apache-2.0）规则全但依赖重、LLM 分析默认外联且需 key、
+  即使关 LLM 仍向 OSV.dev 查依赖，未装；jackychenlu/agent-skill-scanner（MIT、零依赖、宣称不连网）
+  其代码触发本机执行风险检查，未运行/安装其本体。改为按零依赖离线静态扫描思路自研等价扫描器，
+  详见 `~/workspace/tools/skill-scanner/README.md`。
+- 首次全量扫描（2026-12-28，现有 14 个 custom skill）：无 high/critical 告警；
+  最高 find_skills 36 分（medium，均为本职安装命令与否定句误报，原文已设主人确认门）。
+  报告存本机 `~/workspace/tools/skill-scanner/scan-report-2026-12-28.md`。
+- 静态扫描低分不保证安全、高分可能是误报；high/critical 逐条看原文再下结论。
