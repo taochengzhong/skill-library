@@ -444,6 +444,15 @@
    "category": "研究与工具",
    "source": "vercel-labs/skills",
    "status": "✅ 已安装"
+  }  ,
+  {
+   "id": "muse_active_learning",
+   "name": "主动学习",
+   "description": "卡住先查记忆、缺方法去GitHub现学、确认再用、满意记方法库",
+   "category": "研究与工具",
+   "source": "shuo4476-ship-it/muse-active-learning（MIT）",
+   "status": "✅ 已安装（扫描0分）"
   }
+
  ]
 }
