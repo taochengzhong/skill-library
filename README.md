@@ -203,3 +203,8 @@
 - 不用 `BECKETT_READONLY=1`：play_scene/stop_scene 未标 readonly，会连运行画面一起禁掉。
 - token 在 `.beckett/token`，与 `.mcp.json` 一起被 `.gitignore` 排除，不外发不进 Git；导出时插件自动剥离 Beckett 与 token，不进 APK。
 - 用法沉淀在自定义技能 `godot_android_delivery` 的「Beckett 只读自检」一节：交付前先截图查标识/血条/布局/日志。
+
+## Skillify 新技能（2026-12-28 主人确认）
+
+- 新增自定义技能 `godot_procedural_character`（Godot 程序化萌系角色建模）：沉淀《精灵大冒险》经验——几何体参数化拼萌系精灵/训练师（大头小身、眼高光腮红爪垫肚皮分区）、进化阶段特征递增（翅膀大角→王冠光环三尾）、按属性选肢体攻击动作（火喷火/水喷水/草藤蔓/电电弧/普攻挥爪）、squash&stretch 待机、原创不照抄 IP、交付前 Beckett 只读自检截图。已用自研扫描器扫描：0 分 low、无告警。custom skill 现共 15 个。
+- 每月 skill 瘦身对照报告定时任务已建（每月 1 号上午约 10 点）：关掉 skill 对照裸模型效果、删过时条目、合并重复，报告等主人决定删留，不自行删除。
