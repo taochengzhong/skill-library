@@ -196,3 +196,10 @@
   最高 find_skills 36 分（medium，均为本职安装命令与否定句误报，原文已设主人确认门）。
   报告存本机 `~/workspace/tools/skill-scanner/scan-report-2026-12-28.md`。
 - 静态扫描低分不保证安全、高分可能是误报；high/critical 逐条看原文再下结论。
+
+## Godot 只读自检（2026-12-28 主人确认）
+
+- 《精灵大冒险》原工程装 Beckett Lite 免费版（beckettlab/beckett-godot-mcp，MIT v1.18.0，57 工具，Godot 4.4.1），只读自检：启动脚本 `beckett-selfcheck.sh` 设 `BECKETT_ALLOWLIST` 只放行 screenshot/logs_read/get_remote_tree/get_scene_tree/play_scene/stop_scene/wait_until/get_godot_version/get_play_state，写工具被服务器拒绝（实测 write_script/create_node 返回 not in the allowlist）。
+- 不用 `BECKETT_READONLY=1`：play_scene/stop_scene 未标 readonly，会连运行画面一起禁掉。
+- token 在 `.beckett/token`，与 `.mcp.json` 一起被 `.gitignore` 排除，不外发不进 Git；导出时插件自动剥离 Beckett 与 token，不进 APK。
+- 用法沉淀在自定义技能 `godot_android_delivery` 的「Beckett 只读自检」一节：交付前先截图查标识/血条/布局/日志。
