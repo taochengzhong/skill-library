@@ -1,16 +1,16 @@
 # Skill 仓库
 
 陶成忠的 AI Skill 收藏库：搜集所有可用技能，按用途分类整理。
-**总览（更新于 2026-12-28）**：内置技能 59 个（11 分类）· 自定义技能 17 个（5 分类）· 外部候选若干（未安装，见文末）。
+**总览（更新于 2026-12-30）**：内置技能 59 个（11 分类）· 自定义技能 103 个 · 外部候选若干（未安装，见文末）。
 使用约定：回答问题前先查本仓库与已装 skill，有匹配按其流程办；安装新 skill 先安全扫描、主人确认、只装免费。
 ## 目录
 
-- [自定义技能](#自定义技能17)（音乐/视频/3D游戏/写作/研究工具）
+- [自定义技能](#自定义技能103)（音乐/视频/3D游戏/写作/研究工具）
 - [内置技能](#内置技能59)（11 分类）
 - [外部候选（未安装）](#外部候选未安装)
 - [经验沉淀与规则](#论坛经验沉淀25ch-技术板2026-12-27)（论坛/安全扫描/Godot自检/Skillify）
 
-## 自定义技能（17）
+## 自定义技能（103）
 
 ### 音乐制作（5）
 
@@ -22,11 +22,12 @@
 | `instrumental_composer` | 器乐作曲 | 纯器乐/游戏循环/MIDI分轨，逐音符可改 | owoevan-dev/music-skill（MIT） | ✅ 已安装（音色库未下载） |
 | `gemjam_music` | GemJam 音乐包 | 完整五线谱VexFlow、MIDI乐理/和声、钢琴卷帘 | googlecreativelab/agent-skills（Apache-2.0） | ✅ 已安装（不用Gemini key） |
 
-### 视频制作（1）
+### 视频制作（2）
 
 | 技能 | 中文名 | 用途 | 来源 | 状态 |
 |---|---|---|---|---|
 | `muse_video_prompt` | Muse 视频提示词 | 六段式模板、30秒写明时长、超30秒分段拼接、抽帧验证 | masonmosen/muse-video-prompt-skill（MIT） | ✅ 已安装（扫描告警人工核查为误报） |
+| `remotion_best_practices` | Remotion 代码做视频 | React组件写画面、本地渲染出片，歌词MV/字幕卡点/数据动画 | remotion-dev/skills（官方，个人免费） | ✅ 已安装（扫描100分critical人工核查为本职命令，主人2026-12-29确认；不用Lambda/AWS付费） |
 
 ### 3D 与游戏（5）
 
@@ -37,6 +38,143 @@
 | `mobile_3d_legibility` | 3D 手机可读性 | 标识文字手机默认视角一眼看清再交付 | 自学沉淀 | ✅ 使用中 |
 | `godot_android_delivery` | Godot 安卓交付 | Godot打包APK、覆盖安装保签名存档、Beckett只读自检 | 自学沉淀 | ✅ 使用中 |
 | `godot_procedural_character` | Godot 萌系建模 | 几何体拼萌系角色、进化特征递增、属性肢体攻击 | 自学沉淀（Skillify） | ✅ 使用中（扫描0分） |
+
+### 游戏开发技能库 awesome-gamedev-agent-skills（83，2026-12-30 主人确认全部安装）
+
+来源 gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0，免费无 key），82 个 skill + 1 个 router（本地改名 `gamedev-router`），源码在 `~/workspace/external-skills/awesome-gamedev-agent-skills/`，已全部装入 `~/workspace/custom-skills/`。安全扫描：57 个 0 分；4 个 critical（ebitengine-game 91、unity-build-size 89、itch-publish 81、steam-publish 75）人工核查均为误报/本职行为——文档链接含 upload/post 字样、发布 CI 的 token 说明、macOS 打包脚本 subprocess、data URI base64 解码，无读取或外传主人凭据迹象；主人已确认风险。发布类 skill（steam/itch）涉及账号与上传，实际使用前先经主人确认，不自动发布。
+
+**游戏开发·通用学科**
+
+| 技能 | 用途 | 扫描 |
+|---|---|---|
+| `ai-behavior-trees-utility-ai` | Engine-neutral behavior tree and utility AI code for NPCs in any language: Blackboard, reactive composites,… | 0分 |
+| `audio-design` | Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking music under … | 0分 |
+| `camera-systems` | Builds game camera rigs with engine-neutral math, Godot and Cinemachine 3 examples. | 0分 |
+| `create-game-assets` | Plans, generates or sources, and validates consistent game art: style guides, sprites, pixel art, tilesets,… | 0分 |
+| `dialogue-systems` | Implements branching dialogue in Ink, Yarn Spinner or JSON. | 0分 |
+| `game-ai` | Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perception, … | 0分 |
+| `game-feel` | Adds engine-neutral juice to a working mechanic: trauma-based screen shake, hit-stop, eased tweens, squash … | 0分 |
+| `game-ui-ux` | Designs a game's HUD and menu flow. | 0分 |
+| `game-visuals` | Turns everyday requests for a game's look into lighting, materials, particles and rendering choices. | 25分 |
+| `input-systems` | Engine-neutral input architecture with Godot InputMap code: named actions, stick deadzones, buffered presse… | 0分 |
+| `level-design` | Engine-neutral level design with Godot checks: player metrics from the real controller, key and ability gat… | 0分 |
+| `performance-optimization` | Finds and fixes game frame-rate problems by measurement in Godot, Unity, Unreal or Roblox: CPU- vs GPU-boun… | 5分 |
+| `physics-tuning` | Engine-neutral physics tuning with Godot checks: fixed timestep and interpolation, CCD against tunnelling, … | 0分 |
+| `procedural-gen` | Engine-neutral procedural generation in Python with Godot and Unity mappings: seeded RNG, dungeon layouts, … | 0分 |
+| `save-systems` | Engine-neutral save and load (Godot and Python code): what to serialize, slots, autosave, atomic writes, ve… | 0分 |
+| `shader-programming` | Engine-neutral shader technique in GLSL with HLSL equivalents: how dissolve, outline, fresnel rim and post … | 0分 |
+
+**游戏开发·Ebitengine**
+
+| 技能 | 用途 | 扫描 |
+|---|---|---|
+| `ebitengine-game` | Creates, debugs and packages 2D games in Go with Ebitengine v2: a play-and-retry loop, input, pixel-art sca… | 91分 |
+
+**游戏开发·品类**
+
+| 技能 | 用途 | 扫描 |
+|---|---|---|
+| `card-game` | Designs card games and deckbuilders in any engine: cards as data with one effect interpreter, deck zones, a… | 0分 |
+| `fps-shooter` | Designs first-person shooter combat in any engine: hitscan vs projectiles, time-to-kill, damage falloff, re… | 0分 |
+| `platformer` | Designs 2D platformer movement and levels. | 0分 |
+| `puzzle` | Designs grid and logic puzzle games in any engine: match-3 cascades, Sokoban pushing, unique-solution grids… | 0分 |
+| `roguelike` | Designs run-based roguelikes and roguelites in any engine: run structure, permadeath, meta-progression, see… | 0分 |
+| `rpg` | Designs RPG progression and combat numbers in any engine: stats with a modifier stack, XP curves, damage fo… | 0分 |
+| `survival-crafting` | Designs survival-crafting loops in any engine: gathering, recipes and tech trees, carry weight, spoilage, h… | 0分 |
+| `tower-defense` | Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting priorities, armour… | 0分 |
+| `visual-novel` | Builds visual novels and choice-driven stories in Ren'Py or any engine: routes and endings, save-anywhere, … | 0分 |
+
+**游戏开发·Godot**
+
+| 技能 | 用途 | 扫描 |
+|---|---|---|
+| `godot-2d-movement` | Godot 4 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction motion, slopes … | 5分 |
+| `godot-3d-essentials` | Godot 4 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), StandardMaterial3D… | 30分 |
+| `godot-animation` | Godot 4 animation APIs: AnimationPlayer, AnimationTree state machines, AnimatedSprite2D and create_tween() … | 5分 |
+| `godot-audio` | Godot 4 audio APIs: AudioStreamPlayer 2D and 3D, the bus layout, AudioServer volume and mute, polyphony, lo… | 5分 |
+| `godot-csharp` | C# and .NET in Godot 4: partial node classes, the PascalCase lifecycle, [Export] and [Signal], signals as C… | 0分 |
+| `godot-export` | Exports Godot 4 projects: templates, export_presets.cfg for desktop, Web and Android, command-line exports … | 0分 |
+| `godot-gdscript` | GDScript 2.0 for Godot 4: static typing, @export and @onready, await and coroutines, and porting 3.x code. | 5分 |
+| `godot-gdscript-headless-testing` | Runs Godot 4 GDScript tests with godot --headless and a SceneTree runner that exits non-zero on failure, so… | 0分 |
+| `godot-multiplayer` | Godot 4 high-level multiplayer: ENet host and join, @rpc with rpc_id(), MultiplayerSpawner and MultiplayerS… | 25分 |
+| `godot-nodes-scenes` | Godot 4 scene-tree structure: reusable .tscn scenes, instantiate(), autoloads and a checker for broken res:… | 0分 |
+| `godot-physics` | Godot 4 physics API in 2D and 3D: body and Area types, collision_layer and mask bits, Area signals for hurt… | 0分 |
+| `godot-resources` | Godot 4 data-driven design with custom Resources: class_name and @export fields, .tres files, shared refere… | 0分 |
+| `godot-shaders` | Godot 4 Shading Language syntax and pipeline: canvas_item, spatial and particle shaders, built-ins, ShaderM… | 0分 |
+| `godot-signals-groups` | Godot 4 signals and node groups: typed signals, connect() with Callables, one-shot and deferred connections… | 0分 |
+| `godot-tilemap` | Godot 4 tile maps with TileMapLayer and TileSet: atlas sources, data layers, terrain autotiling and set_cel… | 0分 |
+| `godot-ui-control` | Godot 4 Control-node API for menus and HUDs: anchors, Containers, Theme and StyleBox, focus neighbours and … | 0分 |
+
+**游戏开发·其他引擎**
+
+| 技能 | 用途 | 扫描 |
+|---|---|---|
+| `bevy-ecs` | Builds and debugs Bevy 0.20 games in Rust: components, Query and Commands systems, schedules, States, obser… | 0分 |
+| `defold-core` | Builds and debugs Defold 1.14 games in Lua: collections, game objects, input focus, msg.post messaging, fac… | 25分 |
+| `love2d-core` | Builds and debugs LÖVE (Love2D) 11.x games in Lua: main.lua callbacks, conf.lua, fixed steps, crisp pixel-a… | 0分 |
+| `pygame-core` | Builds and debugs 2D games in Python with pygame-ce (imported as pygame): the event-update-draw loop, delta… | 18分 |
+| `roblox-characters` | Roblox player characters: CharacterAdded lifecycle, Humanoid and HumanoidRootPart, R6, R15 and custom rigs,… | 0分 |
+| `roblox-datastores` | Roblox DataStoreService persistence: load on join, save on leave and BindToClose, UpdateAsync vs SetAsync, … | 0分 |
+| `roblox-luau` | Writes and debugs Roblox Luau scripts, services and modules. | 0分 |
+| `roblox-networking` | Roblox client-server networking and anti-exploit: RemoteEvent and RemoteFunction contracts, server authorit… | 0分 |
+| `roblox-physics` | Handles Roblox physics, assemblies, constraints, collision groups, raycasts, shapecasts and network ownership. | 0分 |
+| `roblox-simulator-economy` | Roblox simulator, tycoon and idle-game economies in Luau: upgrade cost curves, income per second, rebirth p… | 9分 |
+| `roblox-studio-workflow` | Edits and tests a Roblox place or Rojo project. | 25分 |
+| `roblox-ui` | Roblox UI with ScreenGui and PlayerGui: ResetOnSpawn, UDim2 scale and offset, UIListLayout flex, safe areas… | 0分 |
+
+**游戏开发·Unity**
+
+| 技能 | 用途 | 扫描 |
+|---|---|---|
+| `unity-animation` | Unity 6.7 and 6.3 LTS character animation with the Animator (Mecanim): states and transitions, blend trees,… | 0分 |
+| `unity-build-pipeline` | Builds and ships Unity 6.7 and 6.3 LTS players: Build Profiles, IL2CPP vs Mono, managed stripping with link… | 0分 |
+| `unity-build-size` | Finds and shrinks what makes a Unity 6.7 or 6.3 LTS build too big: Build Report reading, uncompressed textu… | 89分 |
+| `unity-csharp-scripting` | Writes and fixes Unity 6.7 and 6.3 LTS C# gameplay scripts. | 25分 |
+| `unity-input-system` | Wires Unity 6.7 and 6.3 LTS player input with the Input System package: .inputactions assets, action maps, … | 0分 |
+| `unity-navmesh` | Unity 6.7 and 6.3 LTS pathfinding with the AI Navigation package: NavMeshSurface baking, NavMeshAgent, NavM… | 0分 |
+| `unity-physics` | Unity 6.7 and 6.3 LTS dynamic bodies in 3D and 2D. | 0分 |
+| `unity-scriptableobjects` | Unity 6.7 and 6.3 LTS data and decoupling with ScriptableObjects: CreateAssetMenu config assets, shared run… | 0分 |
+| `unity-tilemap-2d` | Unity 6.7 and 6.3 LTS 2D tilemaps. | 0分 |
+
+**游戏开发·Unreal**
+
+| 技能 | 用途 | 扫描 |
+|---|---|---|
+| `unreal-behavior-trees` | Unreal Engine 5 NPC AI with Behavior Trees, Blackboards, EQS and StateTree: decorators with Observer Aborts… | 0分 |
+| `unreal-blueprints` | Unreal Engine 5 Blueprint visual scripting: Blueprint Classes vs the Level Blueprint, Event Graph, and Cast… | 0分 |
+| `unreal-cpp-gameplay` | Unreal Engine 5 C++ gameplay code: UCLASS and UPROPERTY reflection, the Gameplay Framework, GC-safe pointer… | 0分 |
+| `unreal-enhanced-input` | Unreal Engine 5 player input with Enhanced Input: Input Actions (IA_), Mapping Contexts (IMC_), ETriggerEve… | 0分 |
+| `unreal-niagara` | Unreal Engine 5 Niagara VFX: systems, emitters, User parameters, spawning from C++ or Blueprints, bounds an… | 0分 |
+| `unreal-packaging` | Packages and ships Unreal Engine 5 projects: Shipping builds, cooking, pak/IoStore and RunUAT BuildCookRun … | 0分 |
+
+**游戏开发·Web引擎**
+
+| 技能 | 用途 | 扫描 |
+|---|---|---|
+| `phaser-arcade-physics` | Phaser 4 Arcade Physics movement and collision: bodies, velocity, gravity, colliders vs overlaps, groups an… | 12分 |
+| `phaser-core` | Sets up and debugs Phaser 4 games (and pinned Phaser 3.90): Game config, Scene lifecycle, the loader, scene… | 12分 |
+| `pixijs-rendering` | Builds and debugs 2D browser game rendering with PixiJS v8: async init, Assets loading, the Container and S… | 18分 |
+| `threejs-gltf-loading` | Loads glTF/GLB models into three.js r188 and plays their animations: GLTFLoader, DRACO, Meshopt and KTX2 de… | 30分 |
+| `threejs-materials-lighting` | Lights and shades three.js r188 scenes: standard, physical and unlit materials, lights, shadows, HDR enviro… | 12分 |
+| `threejs-scene-setup` | Sets up and debugs a plain three.js r188 game or 3D scene: import maps, Scene, PerspectiveCamera and WebGLR… | 18分 |
+| `web-game-playtest` | Playtests a browser game through real inputs and verifies the result with screenshots, game state and brows… | 17分 |
+
+**游戏开发·工作流**
+
+| 技能 | 用途 | 扫描 |
+|---|---|---|
+| `game-docs` | Writes and maintains a game's design docs: a one-page GDD with a feature index and short feature notes, kep… | 12分 |
+| `game-jam` | Plans and ships a game jam entry against a fixed deadline: reads the jam rules, scopes to the clock, keeps … | 25分 |
+| `game-loop` | Builds a complete playable game from a short idea, or keeps playing and improving an existing game autonomo… | 0分 |
+| `itch-publish` | Publishes and updates games on itch.io with the butler CLI: butler push to user/game:channel, channel platf… | 81分 |
+| `prototype-fast` | Builds a quick throwaway prototype to answer one question, usually "is this mechanic fun?", or scopes a ver… | 0分 |
+| `steam-publish` | Publishes or updates a game on Steam with Steamworks and SteamPipe: depots, app_build .vdf scripts, steamcm… | 75分 |
+
+**游戏开发·路由**
+
+| 技能 | 用途 | 扫描 |
+|---|---|---|
+| `gamedev-router` | Routes any game-development request to the right skills: detects the engine (Godot, Unity, Unreal, Ebitengi… | 0分 |
 
 ### 写作编辑（3）
 
@@ -53,6 +191,8 @@
 | `last30days_research` | 近30天调研 | Reddit/X/YouTube/新闻免费来源出带来源报告 | mvanhorn/last30days-skill | ✅ 已安装（只用免费来源） |
 | `find_skills` | 查找技能 | skills.sh生态发现甄别安装，先扫描再确认只装免费 | vercel-labs/skills | ✅ 已安装 |
 | `muse_active_learning` | 主动学习 | 卡住先查记忆、缺方法去GitHub现学、确认再用、满意记方法库 | shuo4476-ship-it/muse-active-learning（MIT） | ✅ 已安装（扫描0分） |
+| `grill_me` | 拷问想清楚 | 动手前按决策树分轮拷问，每问给推荐答案，共识达成前不动手 | mattpocock/skills（MIT，约1.8M安装） | ✅ 已安装（扫描0分） |
+| `frontend_design` | 前端设计 | 网页/UI先定设计计划再写代码，避开模板脸，手机尺寸自检 | anthropics/skills（Apache-2.0，约1.3M安装） | ✅ 已安装（扫描0分） |
 
 ## 内置技能（59）
 
@@ -235,6 +375,32 @@
 - MCP 搜索结果多帖反复出现「Omega World」类内容，给陌生隧道地址+MCP 端点邀请连接——未连接、未使用端点。
 - 个别帖讨论给 Agent 开美国手机号/接码/绕平台验证——未跟进。
 - 免费额度帖提醒的来路不明密钥站/绑卡验证类羊毛——未注册任何服务。
+
+## 论坛经验沉淀（2.5ch 技术板，2026-12-30 周三学习）
+
+来源帖（只读，未发帖/未登录，2026-12-28 已学 12 帖已去重跳过）：Godot 逻辑演出切分 thread/27608、Word 批量替换 thread/32883、AI 带货视频验收 thread/33040、克隆声音音色情绪 thread/33101、旧安卓常驻 thread/33085、赚钱讨论 thread/33043、VRChat 建模协作 thread/31987、多视图图片转 GLB thread/33121、3D 过场策划 thread/33114、视频去 AI 感 thread/30136、音乐短视频 thread/20579、定时任务去重键 thread/31821。以下为卡卡归纳，非帖子原文，帖内说法未独立验证。
+
+- **Godot 原型迁移先切分**：规则/状态机/数据与动画、音效、镜头演出分层，信号/事件解耦，演出只订阅状态变化；先做逻辑等价测试再补表现，可调参数数据化，不把 HTML 原型时序耦合带进引擎。
+- **Word 批量替换防静默漏改**：同词可拆多个 run、页眉页脚/文本框/脚注/表格是盲区；验收做计数差+残留扫描+格式抽查（已写入 second_read）。
+- **视频验收抽中间帧**：核心动作拆起-承-合，查中间帧动作完整性/遮挡/文字变形；去 AI 感靠不完美镜头、光线一致、适度颗粒（已写入 muse_video_prompt）。
+- **音乐两条**：唱歌赶拍先按 BPM/小节切分歌词音节；克隆音色与情绪分开验、固定测试句梯度对照（已写入 music_production）。
+- **定时任务去重键**：任务 ID+计划时点+内容哈希组合，太粗漏发太细重复；先抢占标记再执行、重试幂等，「已生成」与「已发送」分开记。
+- **旧安卓常驻成本**：保活/锁屏/坐标漂移/无障碍被回收是常态，操作要截图确认与失败回退，敏感 App 不全自动（与 12-28 手机控制分级合并理解）。
+- **3D 资产与过场**：单图转 3D 遮挡部位靠猜，多视图减少臆造，选型看拓扑/UV/额度；多段过场先定统一母题与衔接帧再分段做，防风格漂移。
+- **赚钱讨论只当假设**：产品化小服务/复购/先验真实付款，帖内金额为匿名轶事无证据，不据此投入。
+
+### 免费候选登记（2026-12-30 论坛帖内说法，未注册未验证，安装/注册需主人确认，只装免费）
+
+| 候选 | 帖内说法 | 状态 |
+|---|---|---|
+| Mobilerun Portal（手机控制） | 免费条件/账号/绑卡未注明（thread/33085） | 候选，与 Agent-VScreen 路线重叠，先核再说 |
+| Tripo3D/TripoSR、Meshy、Rodin、Hunyuan3D（图片转 GLB） | 免费额度与绑卡要求帖内未确认（thread/33121） | 候选，勿当免费可用，需逐个核官方 |
+| Antigravity（3D 过场制作） | 免费条件未注明（thread/33114） | 候选，证据弱 |
+
+### 可疑帖标注（只报告，未照做）
+
+- thread/31987 的 Blender/Unity MCP 连接类做法、thread/33085 旧安卓高权限常驻：未连接、未安装，接入需主人单独批准。
+- thread/33043 赚钱金额无付款证据；板块另见「云电脑免费 T4」「一次性授权定时」类标题帖未打开未验证，不作推荐。
 
 ## 安全扫描（2026-12-28 主人采纳）
 
