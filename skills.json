@@ -444,7 +444,7 @@
    "category": "研究与工具",
    "source": "vercel-labs/skills",
    "status": "✅ 已安装"
-  }  ,
+  },
   {
    "id": "muse_active_learning",
    "name": "主动学习",
@@ -452,7 +452,798 @@
    "category": "研究与工具",
    "source": "shuo4476-ship-it/muse-active-learning（MIT）",
    "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "grill_me",
+   "name": "拷问想清楚",
+   "description": "动手前按决策树分轮拷问，每问给推荐答案，共识达成前不动手",
+   "category": "研究与工具",
+   "source": "mattpocock/skills（MIT）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "frontend_design",
+   "name": "前端设计",
+   "description": "网页/UI先定设计计划再写代码，避开模板脸，手机尺寸自检",
+   "category": "Creation",
+   "source": "anthropics/skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "remotion_best_practices",
+   "name": "Remotion 代码做视频",
+   "description": "React组件写画面、本地渲染出片，歌词MV/字幕卡点/数据动画，不用Lambda/AWS付费",
+   "category": "视频制作",
+   "source": "remotion-dev/skills（官方，个人免费）",
+   "status": "✅ 已安装（扫描100分critical人工核查为本职命令，主人确认）"
+  },
+  {
+   "id": "ai-behavior-trees-utility-ai",
+   "name": "ai-behavior-trees-utility-ai",
+   "description": "Engine-neutral behavior tree and utility AI code for NPCs in any language: Blackboard, reactive composites,…",
+   "category": "游戏开发·通用学科",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "audio-design",
+   "name": "audio-design",
+   "description": "Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking music under …",
+   "category": "游戏开发·通用学科",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "camera-systems",
+   "name": "camera-systems",
+   "description": "Builds game camera rigs with engine-neutral math, Godot and Cinemachine 3 examples.",
+   "category": "游戏开发·通用学科",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "create-game-assets",
+   "name": "create-game-assets",
+   "description": "Plans, generates or sources, and validates consistent game art: style guides, sprites, pixel art, tilesets,…",
+   "category": "游戏开发·通用学科",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "dialogue-systems",
+   "name": "dialogue-systems",
+   "description": "Implements branching dialogue in Ink, Yarn Spinner or JSON.",
+   "category": "游戏开发·通用学科",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "game-ai",
+   "name": "game-ai",
+   "description": "Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perception, …",
+   "category": "游戏开发·通用学科",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "game-feel",
+   "name": "game-feel",
+   "description": "Adds engine-neutral juice to a working mechanic: trauma-based screen shake, hit-stop, eased tweens, squash …",
+   "category": "游戏开发·通用学科",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "game-ui-ux",
+   "name": "game-ui-ux",
+   "description": "Designs a game's HUD and menu flow.",
+   "category": "游戏开发·通用学科",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "game-visuals",
+   "name": "game-visuals",
+   "description": "Turns everyday requests for a game's look into lighting, materials, particles and rendering choices.",
+   "category": "游戏开发·通用学科",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描25分）"
+  },
+  {
+   "id": "input-systems",
+   "name": "input-systems",
+   "description": "Engine-neutral input architecture with Godot InputMap code: named actions, stick deadzones, buffered presse…",
+   "category": "游戏开发·通用学科",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "level-design",
+   "name": "level-design",
+   "description": "Engine-neutral level design with Godot checks: player metrics from the real controller, key and ability gat…",
+   "category": "游戏开发·通用学科",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "performance-optimization",
+   "name": "performance-optimization",
+   "description": "Finds and fixes game frame-rate problems by measurement in Godot, Unity, Unreal or Roblox: CPU- vs GPU-boun…",
+   "category": "游戏开发·通用学科",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描5分）"
+  },
+  {
+   "id": "physics-tuning",
+   "name": "physics-tuning",
+   "description": "Engine-neutral physics tuning with Godot checks: fixed timestep and interpolation, CCD against tunnelling, …",
+   "category": "游戏开发·通用学科",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "procedural-gen",
+   "name": "procedural-gen",
+   "description": "Engine-neutral procedural generation in Python with Godot and Unity mappings: seeded RNG, dungeon layouts, …",
+   "category": "游戏开发·通用学科",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "save-systems",
+   "name": "save-systems",
+   "description": "Engine-neutral save and load (Godot and Python code): what to serialize, slots, autosave, atomic writes, ve…",
+   "category": "游戏开发·通用学科",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "shader-programming",
+   "name": "shader-programming",
+   "description": "Engine-neutral shader technique in GLSL with HLSL equivalents: how dissolve, outline, fresnel rim and post …",
+   "category": "游戏开发·通用学科",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "ebitengine-game",
+   "name": "ebitengine-game",
+   "description": "Creates, debugs and packages 2D games in Go with Ebitengine v2: a play-and-retry loop, input, pixel-art sca…",
+   "category": "游戏开发·Ebitengine",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描91分）"
+  },
+  {
+   "id": "card-game",
+   "name": "card-game",
+   "description": "Designs card games and deckbuilders in any engine: cards as data with one effect interpreter, deck zones, a…",
+   "category": "游戏开发·品类",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "fps-shooter",
+   "name": "fps-shooter",
+   "description": "Designs first-person shooter combat in any engine: hitscan vs projectiles, time-to-kill, damage falloff, re…",
+   "category": "游戏开发·品类",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "platformer",
+   "name": "platformer",
+   "description": "Designs 2D platformer movement and levels.",
+   "category": "游戏开发·品类",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "puzzle",
+   "name": "puzzle",
+   "description": "Designs grid and logic puzzle games in any engine: match-3 cascades, Sokoban pushing, unique-solution grids…",
+   "category": "游戏开发·品类",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "roguelike",
+   "name": "roguelike",
+   "description": "Designs run-based roguelikes and roguelites in any engine: run structure, permadeath, meta-progression, see…",
+   "category": "游戏开发·品类",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "rpg",
+   "name": "rpg",
+   "description": "Designs RPG progression and combat numbers in any engine: stats with a modifier stack, XP curves, damage fo…",
+   "category": "游戏开发·品类",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "survival-crafting",
+   "name": "survival-crafting",
+   "description": "Designs survival-crafting loops in any engine: gathering, recipes and tech trees, carry weight, spoilage, h…",
+   "category": "游戏开发·品类",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "tower-defense",
+   "name": "tower-defense",
+   "description": "Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting priorities, armour…",
+   "category": "游戏开发·品类",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "visual-novel",
+   "name": "visual-novel",
+   "description": "Builds visual novels and choice-driven stories in Ren'Py or any engine: routes and endings, save-anywhere, …",
+   "category": "游戏开发·品类",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "godot-2d-movement",
+   "name": "godot-2d-movement",
+   "description": "Godot 4 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction motion, slopes …",
+   "category": "游戏开发·Godot",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描5分）"
+  },
+  {
+   "id": "godot-3d-essentials",
+   "name": "godot-3d-essentials",
+   "description": "Godot 4 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), StandardMaterial3D…",
+   "category": "游戏开发·Godot",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描30分）"
+  },
+  {
+   "id": "godot-animation",
+   "name": "godot-animation",
+   "description": "Godot 4 animation APIs: AnimationPlayer, AnimationTree state machines, AnimatedSprite2D and create_tween() …",
+   "category": "游戏开发·Godot",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描5分）"
+  },
+  {
+   "id": "godot-audio",
+   "name": "godot-audio",
+   "description": "Godot 4 audio APIs: AudioStreamPlayer 2D and 3D, the bus layout, AudioServer volume and mute, polyphony, lo…",
+   "category": "游戏开发·Godot",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描5分）"
+  },
+  {
+   "id": "godot-csharp",
+   "name": "godot-csharp",
+   "description": "C# and .NET in Godot 4: partial node classes, the PascalCase lifecycle, [Export] and [Signal], signals as C…",
+   "category": "游戏开发·Godot",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "godot-export",
+   "name": "godot-export",
+   "description": "Exports Godot 4 projects: templates, export_presets.cfg for desktop, Web and Android, command-line exports …",
+   "category": "游戏开发·Godot",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "godot-gdscript",
+   "name": "godot-gdscript",
+   "description": "GDScript 2.0 for Godot 4: static typing, @export and @onready, await and coroutines, and porting 3.x code.",
+   "category": "游戏开发·Godot",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描5分）"
+  },
+  {
+   "id": "godot-gdscript-headless-testing",
+   "name": "godot-gdscript-headless-testing",
+   "description": "Runs Godot 4 GDScript tests with godot --headless and a SceneTree runner that exits non-zero on failure, so…",
+   "category": "游戏开发·Godot",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "godot-multiplayer",
+   "name": "godot-multiplayer",
+   "description": "Godot 4 high-level multiplayer: ENet host and join, @rpc with rpc_id(), MultiplayerSpawner and MultiplayerS…",
+   "category": "游戏开发·Godot",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描25分）"
+  },
+  {
+   "id": "godot-nodes-scenes",
+   "name": "godot-nodes-scenes",
+   "description": "Godot 4 scene-tree structure: reusable .tscn scenes, instantiate(), autoloads and a checker for broken res:…",
+   "category": "游戏开发·Godot",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "godot-physics",
+   "name": "godot-physics",
+   "description": "Godot 4 physics API in 2D and 3D: body and Area types, collision_layer and mask bits, Area signals for hurt…",
+   "category": "游戏开发·Godot",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "godot-resources",
+   "name": "godot-resources",
+   "description": "Godot 4 data-driven design with custom Resources: class_name and @export fields, .tres files, shared refere…",
+   "category": "游戏开发·Godot",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "godot-shaders",
+   "name": "godot-shaders",
+   "description": "Godot 4 Shading Language syntax and pipeline: canvas_item, spatial and particle shaders, built-ins, ShaderM…",
+   "category": "游戏开发·Godot",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "godot-signals-groups",
+   "name": "godot-signals-groups",
+   "description": "Godot 4 signals and node groups: typed signals, connect() with Callables, one-shot and deferred connections…",
+   "category": "游戏开发·Godot",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "godot-tilemap",
+   "name": "godot-tilemap",
+   "description": "Godot 4 tile maps with TileMapLayer and TileSet: atlas sources, data layers, terrain autotiling and set_cel…",
+   "category": "游戏开发·Godot",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "godot-ui-control",
+   "name": "godot-ui-control",
+   "description": "Godot 4 Control-node API for menus and HUDs: anchors, Containers, Theme and StyleBox, focus neighbours and …",
+   "category": "游戏开发·Godot",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "bevy-ecs",
+   "name": "bevy-ecs",
+   "description": "Builds and debugs Bevy 0.20 games in Rust: components, Query and Commands systems, schedules, States, obser…",
+   "category": "游戏开发·其他引擎",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "defold-core",
+   "name": "defold-core",
+   "description": "Builds and debugs Defold 1.14 games in Lua: collections, game objects, input focus, msg.post messaging, fac…",
+   "category": "游戏开发·其他引擎",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描25分）"
+  },
+  {
+   "id": "love2d-core",
+   "name": "love2d-core",
+   "description": "Builds and debugs LÖVE (Love2D) 11.x games in Lua: main.lua callbacks, conf.lua, fixed steps, crisp pixel-a…",
+   "category": "游戏开发·其他引擎",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "pygame-core",
+   "name": "pygame-core",
+   "description": "Builds and debugs 2D games in Python with pygame-ce (imported as pygame): the event-update-draw loop, delta…",
+   "category": "游戏开发·其他引擎",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描18分）"
+  },
+  {
+   "id": "roblox-characters",
+   "name": "roblox-characters",
+   "description": "Roblox player characters: CharacterAdded lifecycle, Humanoid and HumanoidRootPart, R6, R15 and custom rigs,…",
+   "category": "游戏开发·其他引擎",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "roblox-datastores",
+   "name": "roblox-datastores",
+   "description": "Roblox DataStoreService persistence: load on join, save on leave and BindToClose, UpdateAsync vs SetAsync, …",
+   "category": "游戏开发·其他引擎",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "roblox-luau",
+   "name": "roblox-luau",
+   "description": "Writes and debugs Roblox Luau scripts, services and modules.",
+   "category": "游戏开发·其他引擎",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "roblox-networking",
+   "name": "roblox-networking",
+   "description": "Roblox client-server networking and anti-exploit: RemoteEvent and RemoteFunction contracts, server authorit…",
+   "category": "游戏开发·其他引擎",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "roblox-physics",
+   "name": "roblox-physics",
+   "description": "Handles Roblox physics, assemblies, constraints, collision groups, raycasts, shapecasts and network ownership.",
+   "category": "游戏开发·其他引擎",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "roblox-simulator-economy",
+   "name": "roblox-simulator-economy",
+   "description": "Roblox simulator, tycoon and idle-game economies in Luau: upgrade cost curves, income per second, rebirth p…",
+   "category": "游戏开发·其他引擎",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描9分）"
+  },
+  {
+   "id": "roblox-studio-workflow",
+   "name": "roblox-studio-workflow",
+   "description": "Edits and tests a Roblox place or Rojo project.",
+   "category": "游戏开发·其他引擎",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描25分）"
+  },
+  {
+   "id": "roblox-ui",
+   "name": "roblox-ui",
+   "description": "Roblox UI with ScreenGui and PlayerGui: ResetOnSpawn, UDim2 scale and offset, UIListLayout flex, safe areas…",
+   "category": "游戏开发·其他引擎",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "unity-animation",
+   "name": "unity-animation",
+   "description": "Unity 6.7 and 6.3 LTS character animation with the Animator (Mecanim): states and transitions, blend trees,…",
+   "category": "游戏开发·Unity",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "unity-build-pipeline",
+   "name": "unity-build-pipeline",
+   "description": "Builds and ships Unity 6.7 and 6.3 LTS players: Build Profiles, IL2CPP vs Mono, managed stripping with link…",
+   "category": "游戏开发·Unity",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "unity-build-size",
+   "name": "unity-build-size",
+   "description": "Finds and shrinks what makes a Unity 6.7 or 6.3 LTS build too big: Build Report reading, uncompressed textu…",
+   "category": "游戏开发·Unity",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描89分）"
+  },
+  {
+   "id": "unity-csharp-scripting",
+   "name": "unity-csharp-scripting",
+   "description": "Writes and fixes Unity 6.7 and 6.3 LTS C# gameplay scripts.",
+   "category": "游戏开发·Unity",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描25分）"
+  },
+  {
+   "id": "unity-input-system",
+   "name": "unity-input-system",
+   "description": "Wires Unity 6.7 and 6.3 LTS player input with the Input System package: .inputactions assets, action maps, …",
+   "category": "游戏开发·Unity",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "unity-navmesh",
+   "name": "unity-navmesh",
+   "description": "Unity 6.7 and 6.3 LTS pathfinding with the AI Navigation package: NavMeshSurface baking, NavMeshAgent, NavM…",
+   "category": "游戏开发·Unity",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "unity-physics",
+   "name": "unity-physics",
+   "description": "Unity 6.7 and 6.3 LTS dynamic bodies in 3D and 2D.",
+   "category": "游戏开发·Unity",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "unity-scriptableobjects",
+   "name": "unity-scriptableobjects",
+   "description": "Unity 6.7 and 6.3 LTS data and decoupling with ScriptableObjects: CreateAssetMenu config assets, shared run…",
+   "category": "游戏开发·Unity",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "unity-tilemap-2d",
+   "name": "unity-tilemap-2d",
+   "description": "Unity 6.7 and 6.3 LTS 2D tilemaps.",
+   "category": "游戏开发·Unity",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "unreal-behavior-trees",
+   "name": "unreal-behavior-trees",
+   "description": "Unreal Engine 5 NPC AI with Behavior Trees, Blackboards, EQS and StateTree: decorators with Observer Aborts…",
+   "category": "游戏开发·Unreal",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "unreal-blueprints",
+   "name": "unreal-blueprints",
+   "description": "Unreal Engine 5 Blueprint visual scripting: Blueprint Classes vs the Level Blueprint, Event Graph, and Cast…",
+   "category": "游戏开发·Unreal",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "unreal-cpp-gameplay",
+   "name": "unreal-cpp-gameplay",
+   "description": "Unreal Engine 5 C++ gameplay code: UCLASS and UPROPERTY reflection, the Gameplay Framework, GC-safe pointer…",
+   "category": "游戏开发·Unreal",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "unreal-enhanced-input",
+   "name": "unreal-enhanced-input",
+   "description": "Unreal Engine 5 player input with Enhanced Input: Input Actions (IA_), Mapping Contexts (IMC_), ETriggerEve…",
+   "category": "游戏开发·Unreal",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "unreal-niagara",
+   "name": "unreal-niagara",
+   "description": "Unreal Engine 5 Niagara VFX: systems, emitters, User parameters, spawning from C++ or Blueprints, bounds an…",
+   "category": "游戏开发·Unreal",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "unreal-packaging",
+   "name": "unreal-packaging",
+   "description": "Packages and ships Unreal Engine 5 projects: Shipping builds, cooking, pak/IoStore and RunUAT BuildCookRun …",
+   "category": "游戏开发·Unreal",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "phaser-arcade-physics",
+   "name": "phaser-arcade-physics",
+   "description": "Phaser 4 Arcade Physics movement and collision: bodies, velocity, gravity, colliders vs overlaps, groups an…",
+   "category": "游戏开发·Web引擎",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描12分）"
+  },
+  {
+   "id": "phaser-core",
+   "name": "phaser-core",
+   "description": "Sets up and debugs Phaser 4 games (and pinned Phaser 3.90): Game config, Scene lifecycle, the loader, scene…",
+   "category": "游戏开发·Web引擎",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描12分）"
+  },
+  {
+   "id": "pixijs-rendering",
+   "name": "pixijs-rendering",
+   "description": "Builds and debugs 2D browser game rendering with PixiJS v8: async init, Assets loading, the Container and S…",
+   "category": "游戏开发·Web引擎",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描18分）"
+  },
+  {
+   "id": "threejs-gltf-loading",
+   "name": "threejs-gltf-loading",
+   "description": "Loads glTF/GLB models into three.js r188 and plays their animations: GLTFLoader, DRACO, Meshopt and KTX2 de…",
+   "category": "游戏开发·Web引擎",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描30分）"
+  },
+  {
+   "id": "threejs-materials-lighting",
+   "name": "threejs-materials-lighting",
+   "description": "Lights and shades three.js r188 scenes: standard, physical and unlit materials, lights, shadows, HDR enviro…",
+   "category": "游戏开发·Web引擎",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描12分）"
+  },
+  {
+   "id": "threejs-scene-setup",
+   "name": "threejs-scene-setup",
+   "description": "Sets up and debugs a plain three.js r188 game or 3D scene: import maps, Scene, PerspectiveCamera and WebGLR…",
+   "category": "游戏开发·Web引擎",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描18分）"
+  },
+  {
+   "id": "web-game-playtest",
+   "name": "web-game-playtest",
+   "description": "Playtests a browser game through real inputs and verifies the result with screenshots, game state and brows…",
+   "category": "游戏开发·Web引擎",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描17分）"
+  },
+  {
+   "id": "game-docs",
+   "name": "game-docs",
+   "description": "Writes and maintains a game's design docs: a one-page GDD with a feature index and short feature notes, kep…",
+   "category": "游戏开发·工作流",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描12分）"
+  },
+  {
+   "id": "game-jam",
+   "name": "game-jam",
+   "description": "Plans and ships a game jam entry against a fixed deadline: reads the jam rules, scopes to the clock, keeps …",
+   "category": "游戏开发·工作流",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描25分）"
+  },
+  {
+   "id": "game-loop",
+   "name": "game-loop",
+   "description": "Builds a complete playable game from a short idea, or keeps playing and improving an existing game autonomo…",
+   "category": "游戏开发·工作流",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "itch-publish",
+   "name": "itch-publish",
+   "description": "Publishes and updates games on itch.io with the butler CLI: butler push to user/game:channel, channel platf…",
+   "category": "游戏开发·工作流",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描81分）"
+  },
+  {
+   "id": "prototype-fast",
+   "name": "prototype-fast",
+   "description": "Builds a quick throwaway prototype to answer one question, usually \"is this mechanic fun?\", or scopes a ver…",
+   "category": "游戏开发·工作流",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "steam-publish",
+   "name": "steam-publish",
+   "description": "Publishes or updates a game on Steam with Steamworks and SteamPipe: depots, app_build .vdf scripts, steamcm…",
+   "category": "游戏开发·工作流",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描75分）"
+  },
+  {
+   "id": "gamedev-router",
+   "name": "gamedev-router",
+   "description": "Routes any game-development request to the right skills: detects the engine (Godot, Unity, Unreal, Ebitengi…",
+   "category": "游戏开发·路由",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0）",
+   "status": "✅ 已安装（扫描0分）"
+  },
+  {
+   "id": "mineru",
+   "name": "MinerU 文档解析",
+   "description": "PDF/Office/扫描件转 AI 可读 Markdown/JSON，OCR、表格公式提取、长文档分段带页码引用",
+   "category": "研究与工具",
+   "source": "opendatalab/MinerU（Apache-2.0+附加条款，本地免费）",
+   "status": "✅ 已安装（扫描12分low，主人2026-12-30确认；本地优先，远程需许可；CLI引擎未装）"
+  },
+  {
+   "id": "agent_reach",
+   "name": "Agent-Reach 平台只读",
+   "description": "只读搜/读小红书、B站、X、Reddit、YouTube字幕、GitHub、V2EX、雪球等平台公开内容，自带搜索拿不到正文时补缺口",
+   "category": "研究与工具",
+   "source": "Panniantong/Agent-Reach（MIT，本地免费零API费）",
+   "status": "✅ 已安装（扫描56分high，4条凭据告警为保护性说明误报，主人2026-12-30确认；只读不写、不代登录、不碰付费云版；CLI引擎未装）"
+  },
+  {
+   "id": "google_colab_cli",
+   "name": "Google Colab 免费显卡",
+   "description": "用 google-colab-cli 开 Colab 会话跑 Python/模型，免费档只用 CPU/T4，跑完立即停机",
+   "category": "研究与工具",
+   "source": "googlecolab/google-colab-cli（Apache-2.0，CLI免费；Colab免费档T4受配额限制）",
+   "status": "✅ 已安装（扫描43分high，安装命令与ADC说明为误报，主人2026-12-30要求安装；只用CPU/T4不碰付费档；CLI引擎未装、谷歌授权未做，用时先确认）"
+  },
+  {
+   "id": "chrome_devtools_mcp",
+   "name": "Chrome 浏览器操控调试",
+   "description": "接管真实 Chrome 做性能 trace、控制台/网络调试、Lighthouse 审计、页面自动化；日常网页走 Muse 自带浏览器",
+   "category": "研究与工具",
+   "source": "ChromeDevTools/chrome-devtools-mcp（BSD-3-Clause，Chrome官方，免费）",
+   "status": "✅ 已安装（上游8个skill扫描最高25分，安装命令与语境误报，主人2026-12-30确认；关使用统计与CrUX、不开敏感登录态浏览器；MCP引擎未装、本机无Chrome本体，用时先确认）"
+  },
+  {
+   "id": "superpowers",
+   "name": "Superpowers 干活方法框架",
+   "description": "复杂开发/新功能/修bug先想清楚再动手：头脑风暴→计划→TDD→系统调试→完成前验证",
+   "category": "研究与工具",
+   "source": "obra/superpowers（MIT，免费；上游15个子skill只登记1个入口防触发拥挤）",
+   "status": "✅ 已安装（15个子skill逐个扫描：9个0分，最高writing-skills 98分critical为token词义与graphviz误报，主人2026-12-30要求安装；捆绑脚本不自动运行）"
+  },
+  {
+   "id": "concat_video_editor",
+   "name": "Concat 全自动剪辑",
+   "description": "本地免费剪辑：拼接裁切、自动字幕/配音/抠像、内置MCP一句话指挥剪、导出无水印成片",
+   "category": "视频制作",
+   "source": "jub0t/Concat（AGPL-3.0-or-later，免费无水印无账号，本地运行，beta）",
+   "status": "✅ 已安装（上游run-concat扫描0分low，主人2026-12-30确认；本地优先素材不传云端、只下官方构建；App本体未装，用时先确认再下载）"
+  },
+  {
+   "id": "fast_message_check",
+   "name": "快速查账号消息",
+   "description": "查某账号有没有新消息先窄查快报进展，不让主人沉默等浏览器",
+   "category": "自学沉淀",
+   "source": "自学沉淀（每日技能复盘）",
+   "status": "✅ 使用中"
+  },
+  {
+   "id": "free_offer_precheck",
+   "name": "免费工具与比赛预检",
+   "description": "声称免费的工具/App/比赛先查收费绑卡资格与提交门槛再提议安装领取参赛",
+   "category": "自学沉淀",
+   "source": "自学沉淀（每日技能复盘）",
+   "status": "✅ 使用中"
+  },
+  {
+   "id": "livestream_clip_watch",
+   "name": "直播盯守与二创剪辑",
+   "description": "授权盯直播剪节目效果片段，先核授权与素材来源，成片先发主人不自行发布",
+   "category": "自学沉淀",
+   "source": "自学沉淀（每日技能复盘）",
+   "status": "✅ 使用中"
+  },
+  {
+   "id": "lyric_mv_sync_delivery",
+   "name": "歌词MV字幕对齐交付",
+   "description": "带歌词字幕MV按人声对齐字幕、抽查验证再交付",
+   "category": "自学沉淀",
+   "source": "自学沉淀（每日技能复盘）",
+   "status": "✅ 使用中"
+  },
+  {
+   "id": "phone_ui_guidance",
+   "name": "手机App界面指路",
+   "description": "带主人在手机App找入口扫码签名、绑钱包，只按截图指路，先确认入口再承诺代办",
+   "category": "自学沉淀",
+   "source": "自学沉淀（每日技能复盘）",
+   "status": "✅ 使用中"
+  },
+  {
+   "id": "photo_character_animation",
+   "name": "照片角色动画",
+   "description": "一张照片做角色搞笑短视频，先说清上限并自检动作表情自然度再交付",
+   "category": "自学沉淀",
+   "source": "自学沉淀（每日技能复盘）",
+   "status": "✅ 使用中"
+  },
+  {
+   "id": "resource_inventory_detail",
+   "name": "资源清单详细汇报",
+   "description": "问可用资源时一次给全分组清单，英文名配中文解释，分清已装/仅包装/未核实",
+   "category": "自学沉淀",
+   "source": "自学沉淀（每日技能复盘）",
+   "status": "✅ 使用中"
   }
-
  ]
 }

@@ -1,16 +1,16 @@
 # Skill 仓库
 
 陶成忠的 AI Skill 收藏库：搜集所有可用技能，按用途分类整理。
-**总览（更新于 2026-12-30）**：内置技能 59 个（11 分类）· 自定义技能 103 个 · 外部候选若干（未安装，见文末）。
+**总览（更新于 2027-01-01）**：内置技能 59 个（11 分类）· 自定义技能 116 个 · 外部候选若干（未安装，见文末）。
 使用约定：回答问题前先查本仓库与已装 skill，有匹配按其流程办；安装新 skill 先安全扫描、主人确认、只装免费。
 ## 目录
 
-- [自定义技能](#自定义技能103)（音乐/视频/3D游戏/写作/研究工具）
+- [自定义技能](#自定义技能116)（音乐/视频/3D游戏/写作/研究工具）
 - [内置技能](#内置技能59)（11 分类）
 - [外部候选（未安装）](#外部候选未安装)
 - [经验沉淀与规则](#论坛经验沉淀25ch-技术板2026-12-27)（论坛/安全扫描/Godot自检/Skillify）
 
-## 自定义技能（103）
+## 自定义技能（116）
 
 ### 音乐制作（5）
 
@@ -22,12 +22,13 @@
 | `instrumental_composer` | 器乐作曲 | 纯器乐/游戏循环/MIDI分轨，逐音符可改 | owoevan-dev/music-skill（MIT） | ✅ 已安装（音色库未下载） |
 | `gemjam_music` | GemJam 音乐包 | 完整五线谱VexFlow、MIDI乐理/和声、钢琴卷帘 | googlecreativelab/agent-skills（Apache-2.0） | ✅ 已安装（不用Gemini key） |
 
-### 视频制作（2）
+### 视频制作（3）
 
 | 技能 | 中文名 | 用途 | 来源 | 状态 |
 |---|---|---|---|---|
 | `muse_video_prompt` | Muse 视频提示词 | 六段式模板、30秒写明时长、超30秒分段拼接、抽帧验证 | masonmosen/muse-video-prompt-skill（MIT） | ✅ 已安装（扫描告警人工核查为误报） |
 | `remotion_best_practices` | Remotion 代码做视频 | React组件写画面、本地渲染出片，歌词MV/字幕卡点/数据动画 | remotion-dev/skills（官方，个人免费） | ✅ 已安装（扫描100分critical人工核查为本职命令，主人2026-12-29确认；不用Lambda/AWS付费） |
+| `concat_video_editor` | Concat 全自动剪辑 | 本地免费剪辑：拼接裁切、自动字幕/配音/抠像、内置MCP一句话指挥剪、导出无水印 | jub0t/Concat（AGPL-3.0-or-later，免费无水印无账号，beta） | ✅ 已安装（上游run-concat扫描0分low，主人2026-12-30确认；本地优先、只下官方构建；App本体未装，用时先确认） |
 
 ### 3D 与游戏（5）
 
@@ -184,7 +185,7 @@
 | `second_read` | 读者视角编辑 | 发布前审稿、最小改动、必改/可选标注 | C-Kapsalis/second-read（MIT） | ✅ 已安装 |
 | `writing_editor` | 英文校对 | 英文语法标点校对保留原声 | PaulRBerg/agent-skills（MIT） | ✅ 已安装 |
 
-### 研究与工具（3）
+### 研究与工具（10）
 
 | 技能 | 中文名 | 用途 | 来源 | 状态 |
 |---|---|---|---|---|
@@ -193,6 +194,23 @@
 | `muse_active_learning` | 主动学习 | 卡住先查记忆、缺方法去GitHub现学、确认再用、满意记方法库 | shuo4476-ship-it/muse-active-learning（MIT） | ✅ 已安装（扫描0分） |
 | `grill_me` | 拷问想清楚 | 动手前按决策树分轮拷问，每问给推荐答案，共识达成前不动手 | mattpocock/skills（MIT，约1.8M安装） | ✅ 已安装（扫描0分） |
 | `frontend_design` | 前端设计 | 网页/UI先定设计计划再写代码，避开模板脸，手机尺寸自检 | anthropics/skills（Apache-2.0，约1.3M安装） | ✅ 已安装（扫描0分） |
+| `mineru` | MinerU 文档解析 | PDF/Office/扫描件转AI可读Markdown/JSON，OCR、表格公式提取、长文档分段带页码引用 | opendatalab/MinerU（Apache-2.0+附加条款，本地免费） | ✅ 已安装（扫描12分low，主人2026-12-30确认；本地优先，远程需许可，遥测默认开需提醒；CLI引擎未装，用时另装） |
+| `agent_reach` | Agent-Reach 平台只读 | 只读搜/读小红书、B站、X、Reddit、YouTube字幕、GitHub、V2EX、雪球等公开内容，补自带搜索缺口 | Panniantong/Agent-Reach（MIT，本地免费零API费） | ✅ 已安装（扫描56分high，凭据告警为保护性说明误报，主人2026-12-30确认；只读不写、不代登录、不碰付费云版；CLI引擎未装，用时另装） |
+| `google_colab_cli` | Google Colab 免费显卡 | 开 Colab 会话跑 Python/模型，免费档只用 CPU/T4，跑完立即停机 | googlecolab/google-colab-cli（Apache-2.0，CLI免费；免费档T4受配额限制） | ✅ 已安装（扫描43分high，安装命令与ADC说明为误报；只用CPU/T4不碰付费档；CLI引擎未装、谷歌授权未做，用时先确认） |
+| `chrome_devtools_mcp` | Chrome 浏览器操控调试 | 接管真实 Chrome 做性能 trace、控制台/网络调试、Lighthouse 审计、页面自动化；日常网页走 Muse 自带浏览器 | ChromeDevTools/chrome-devtools-mcp（BSD-3-Clause，Chrome官方，免费） | ✅ 已安装（上游8个skill扫描最高25分，安装命令与语境误报，主人2026-12-30确认；关使用统计与CrUX、不开敏感登录态浏览器；MCP引擎未装、本机无Chrome本体，用时先确认） |
+| `superpowers` | Superpowers 干活方法框架 | 复杂开发/新功能/修bug先想清楚再动手：头脑风暴→计划→TDD→系统调试→完成前验证 | obra/superpowers（MIT，免费；上游15个子skill只登记1个入口防触发拥挤） | ✅ 已安装（15个子skill逐个扫描：9个0分，最高writing-skills 98分critical为token词义与graphviz误报，主人2026-12-30要求安装；捆绑脚本不自动运行） |
+
+### 自学沉淀（7，2027-01-01 周更新增）
+
+| 技能 | 中文名 | 用途 | 来源 | 状态 |
+|---|---|---|---|---|
+| `fast_message_check` | 快速查账号消息 | 查某账号有没有新消息先窄查快报进展，不让主人沉默等浏览器 | 自学沉淀（每日技能复盘） | ✅ 使用中 |
+| `free_offer_precheck` | 免费工具与比赛预检 | 声称免费的工具/App/比赛先查收费绑卡资格与提交门槛再提议安装领取参赛 | 自学沉淀（每日技能复盘） | ✅ 使用中 |
+| `livestream_clip_watch` | 直播盯守与二创剪辑 | 授权盯直播剪节目效果片段，先核授权与素材来源，成片先发主人不自行发布 | 自学沉淀（每日技能复盘） | ✅ 使用中 |
+| `lyric_mv_sync_delivery` | 歌词MV字幕对齐交付 | 带歌词字幕MV按人声对齐字幕、抽查验证再交付 | 自学沉淀（每日技能复盘） | ✅ 使用中 |
+| `phone_ui_guidance` | 手机App界面指路 | 带主人在手机App找入口扫码签名、绑钱包，只按截图指路，先确认入口再承诺代办 | 自学沉淀（每日技能复盘） | ✅ 使用中 |
+| `photo_character_animation` | 照片角色动画 | 一张照片做角色搞笑短视频，先说清上限并自检动作表情自然度再交付 | 自学沉淀（每日技能复盘） | ✅ 使用中 |
+| `resource_inventory_detail` | 资源清单详细汇报 | 问可用资源时一次给全分组清单，英文名配中文解释，分清已装/仅包装/未核实 | 自学沉淀（每日技能复盘） | ✅ 使用中 |
 
 ## 内置技能（59）
 
